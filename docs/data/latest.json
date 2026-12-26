@@ -1,8 +1,1281 @@
 {
   "source": "World Reader",
-  "generated_at": "2026-12-26T13:07:17.014757-05:00",
+  "generated_at": "2026-12-26T17:46:24.888594-05:00",
   "timezone": "America/Toronto",
   "items": [
+    {
+      "id": "21a2bc97f17c375f5b075bdbc4ab65263446796d",
+      "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
+      "title": "Live: Aussies looking to steady ship on day two at MCG",
+      "published_at": "2026-12-26T17:42:23-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "Steve Smith and Cameron Green resume for Australia after weather allowed for only 29 overs to be bowled on Boxing Day at the MCG. Follow live.",
+      "byline": "Chris De Silva and Henry Hanson",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.0,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "6a569d938e73e5cd5f3d5b4d5b5c87198d8563cf",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+      "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+      "published_at": "2026-12-26T17:40:34-05:00",
+      "section": "South China Morning Post",
+      "source": "South China Morning Post",
+      "country": "Hong Kong, China",
+      "summary_auto": "The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources reported that at least one person was killed in the strike, with the possibility of further casualties. Hezbollah has not yet issued a statement. The army identified the target as Abu Issa, saying he “assumed the position of Hezbollah’s Chief of Staff approximately one year ago”.",
+      "byline": "Agencies",
+      "feed_key": "scmp",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.934,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "f044fd528d02ebedac9bd04bd27170e937ae5265",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+      "title": "Who are Manchester United’s top five January transfer window targets?",
+      "published_at": "2026-12-26T17:19:57-05:00",
+      "section": "Al Jazeera",
+      "source": "Al Jazeera",
+      "country": "Qatar",
+      "summary_auto": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
+      "byline": "",
+      "feed_key": "aljazeera",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.202,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "a35721116854872b48d3bc0109920863955396d4",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+      "title": "Poland says Russian drone crashed on its territory",
+      "published_at": "2026-12-26T17:15:27-05:00",
+      "section": "South China Morning Post",
+      "source": "South China Morning Post",
+      "country": "Hong Kong, China",
+      "summary_auto": "A Russian drone breached Polish airspace on Saturday, the Polish army said, amid rising tensions on Nato’s eastern flank after a series of similar incidents. Airspace incursions from Finland to Romania have stoked fears that Russia’s war ‌in Ukraine could spill over on to Nato territory. These worries were exacerbated on Friday when Finland said an object it shot down in its airspace two days earlier was “highly likely” to have been a Russian cruise missile.",
+      "byline": "Reuters",
+      "feed_key": "scmp",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.904,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "8de813bfee83793a47830e1890ec68856cef3367",
+      "url": "https://www.abc.net.au/news/2026-12-27/tas-daniel-j-townsend-creativity-disability-idpwd/107516020",
+      "title": "A poetry workshop changed a lifetime of self-perception for Daniel J Townsend",
+      "published_at": "2026-12-26T17:13:59-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "Music has been a constant in his life, but the way Townsend understands his place within it has changed. Now, he wants to help people of all abilities find belonging.",
+      "byline": "Clancy Balen",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.723,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "8ec2eb470a9a3f5ee3c30eefbefec22a87bdfb08",
+      "url": "https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716",
+      "title": "Sports power couple Mary Fowler and Nathan Cleary announce engagement",
+      "published_at": "2026-12-26T17:08:50-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "Fowler has posted a series of photos to her Instagram, with text that says: \"Hi, this is my fiancé.\"",
+      "byline": "Shannon Corvo",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.459,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "be318615b3fad8a932606c824ed902d67fea6d77",
+      "url": "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712",
+      "title": "Tropical low expected to reach category one off Far North Queensland",
+      "published_at": "2026-12-26T17:04:53-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "A tropical low is expected to intensify into a cyclone this afternoon before making landfall tomorrow morning between Cape Melville and Cape Tribulation, bringing damaging winds and heavy rain.",
+      "byline": "",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.751,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "c09088894a32f8e1dbf6cdb1778ed266b1d90fa9",
+      "url": "https://mexiconewsdaily.com/mnd-tutor/mnd-tutor-christmas-markets/",
+      "title": "MND Tutor | Christmas markets",
+      "published_at": "2026-12-26T17:00:34-05:00",
+      "section": "Mexico News Daily",
+      "source": "Mexico News Daily",
+      "country": "Mexico",
+      "summary_auto": "Christmas markets are a unique feature of the holiday season in Mexico. Learn more about them with MND Tutor. The post  MND Tutor | Christmas markets  appeared first on  Mexico News Daily",
+      "byline": "MND Intelligence",
+      "feed_key": "mexiconewsdaily",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.402,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "287c93a0c8732f99678235e45457a3bd57459068",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+      "title": "Can AI topple live-action? China leads the trend as microdramas captivate global audiences",
+      "published_at": "2026-12-26T17:00:10-05:00",
+      "section": "South China Morning Post",
+      "source": "South China Morning Post",
+      "country": "Hong Kong, China",
+      "summary_auto": "Having spent nearly two decades in the entertainment industry, veteran producer Xu Guodong thought he knew a runaway hit when he saw it. He had waited almost six months to cast top actors for a live-action microdrama, which went on to draw more than 1 billion views and win an industry award in September – yet on the platform where it streamed, it still trailed shows generated by artificial intelligence in popularity. To Xu, the upset was a warning that another shift was under way in his...",
+      "byline": "Alice Li,He Huifeng",
+      "feed_key": "scmp",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.92,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "27d5609df9a7373a3b167c2e587700e12fd31b5d",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+      "title": "Halal butchery in France faces online Islamophobic attacks",
+      "published_at": "2026-12-26T16:44:53-05:00",
+      "section": "Al Jazeera",
+      "source": "Al Jazeera",
+      "country": "Qatar",
+      "summary_auto": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+      "byline": "",
+      "feed_key": "aljazeera",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.7,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "8778c75abbe43c19cfa89eaf152e60f161d20ed9",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
+      "title": "Israel’s new PM warns against incitement as anti-government protest turns violent",
+      "published_at": "2026-12-26T16:43:38-05:00",
+      "section": "South China Morning Post",
+      "source": "South China Morning Post",
+      "country": "Hong Kong, China",
+      "summary_auto": "Thousands of Israelis gathered for the latest anti-government protests on Saturday night, some lighting fires and throwing bottles, while the new prime minister warned against “dangerous incitement” and said several people had been arrested for threatening elected officials and “plotting murder”. The sometimes violent demonstrations against Prime Minister Gadi Eisenkot’s government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to...",
+      "byline": "Associated Press",
+      "feed_key": "scmp",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.947,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "9f92ca6717abf94ac9d4c19429052d249e9425c6",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "published_at": "2026-12-26T16:38:10-05:00",
+      "section": "BBC",
+      "source": "BBC",
+      "country": "United Kingdom",
+      "summary_auto": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "byline": "",
+      "feed_key": "bbc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.243,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "02331915500522f53c80ce1b99527bc4a97841c2",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "published_at": "2026-12-26T16:37:24-05:00",
+      "section": "Al Jazeera",
+      "source": "Al Jazeera",
+      "country": "Qatar",
+      "summary_auto": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "byline": "",
+      "feed_key": "aljazeera",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.0,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "c59632a059979bcee4a9384bdb511e0d990de2e8",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3379037/clock-ticking-western-tech-lock-stake-chinas-future",
+      "title": "The clock is ticking for Western tech to lock in a stake in China’s future",
+      "published_at": "2026-12-26T16:30:06-05:00",
+      "section": "South China Morning Post",
+      "source": "South China Morning Post",
+      "country": "Hong Kong, China",
+      "summary_auto": "At the recent Zhuhai air show, China displayed the C919 and models of the developing C929, alongside the domestic engines designed for them: the CJ-1000A and the more powerful CJ-2000 series. The same period saw intensified US debates over further restrictions on advanced chips and Nvidia’s access to the Chinese market, even as Chinese companies continued to gain share in domestic artificial intelligence (AI) accelerators. These developments point to a larger transformation.",
+      "byline": "Zhengxu Wang",
+      "feed_key": "scmp",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "Opinion",
+        "sentiment": 0.915,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "74d5d9d2249be620f54bc4095652935cd43e0d6b",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/nelson-skalbania-dead-at-88-9.7475082?cmp=rss",
+      "title": "Nelson Skalbania, Vancouver businessman who signed Gretzky to 1st pro contract, dies at 88",
+      "published_at": "2026-12-26T16:28:03-05:00",
+      "section": "Canada",
+      "source": "CBC News",
+      "country": "Canada",
+      "summary_auto": "Nelson Skalbania has died at the age of 88. He was best known for signing 17-year-old Gretzky to a contract to play for the Indianapolis Racers of the World Hockey Association, before selling his contract to the Edmonton Oilers.",
+      "byline": "Arden McLeod",
+      "feed_key": "canada",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.459,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "b87fb1f27573e6ad7c3c0c7bf87c6a1b1dd97b49",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "published_at": "2026-12-26T16:25:48-05:00",
+      "section": "Al Jazeera",
+      "source": "Al Jazeera",
+      "country": "Qatar",
+      "summary_auto": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "byline": "",
+      "feed_key": "aljazeera",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.807,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "43bf588182ec39ccc0e3b462b130a11e21adcde0",
+      "url": "https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesda/107538640",
+      "title": "Locals, visitors told to leave early as Wimmera faces catastrophic fire day",
+      "published_at": "2026-12-26T16:25:37-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "Authorities say extreme heat and gusty winds will put lives at risk if a fire breaks out in western Victoria on Tuesday.",
+      "byline": "Melissa Brown",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.852,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "cde8b4fdb9d69af1d0424108d54ff70fb64fffde",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+      "published_at": "2026-12-26T16:21:51-05:00",
+      "section": "Al Jazeera",
+      "source": "Al Jazeera",
+      "country": "Qatar",
+      "summary_auto": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+      "byline": "",
+      "feed_key": "aljazeera",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.869,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "d4f0c66d80d1bb35c37a3788d003d57966a3ec62",
+      "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "published_at": "2026-12-26T16:11:33-05:00",
+      "section": "France 24",
+      "source": "France 24",
+      "country": "France",
+      "summary_auto": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
+      "byline": "FRANCE 24",
+      "feed_key": "france24",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.92,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "50d25ea4300a0f8923abc85328f702877db4a511",
+      "url": "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206",
+      "title": "Liam Neeson's recent film raises question of cost versus profit for Australia",
+      "published_at": "2026-12-26T16:10:42-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.",
+      "byline": "Niki Burnside",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.448,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "efa90e9c349cb1b07e36693afd94f91ffccfb4e1",
+      "url": "https://www.abc.net.au/news/2026-12-27/qld-e-bike-e-scooter-battery-fires-charging-safety-warning/107534094",
+      "title": "Fire experts warn of dangers lurking in popular Christmas gifts",
+      "published_at": "2026-12-26T16:09:19-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "Modifying e-bikes and e-scooters, using unsuitable batteries or leaving devices charging unsupervised could prove fatal, according to fire investigators.",
+      "byline": "Jordan Bissell",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.863,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "ac414c39f0358a9880569d15e09a8a247212a66e",
+      "url": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558",
+      "title": "Bunnings facial recognition rollout on track despite data breaches",
+      "published_at": "2026-12-26T16:02:18-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "Despite recently losing the personal data of 70,000 customers, the hardware giant will continue to push the boundaries of privacy by introducing the technology in its stores from February.",
+      "byline": "Malcolm Sutton",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.292,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "b605d9b686c96229950ecb57bf92c6289acbfe9e",
+      "url": "https://www.abc.net.au/news/2026-12-27/el-ni%C3%B1o-is-an-unreliable-predictor-when-it-comes-to-sa-weather/107521252",
+      "title": "El Niño is an unreliable weather predictor when it comes to SA weather",
+      "published_at": "2026-12-26T15:59:01-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "While El Niño is a reliable rainfall predictor for the eastern states, it's an unreliable barometer when it comes to South Australia.",
+      "byline": "Lincoln Rothall",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.0,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "c436e493a4fc023b0ef3e52c36af97e5969740f9",
+      "url": "https://www.abc.net.au/news/2026-12-27/england-suffer-injury-scare-joe-root-vs-south-africa/107538678",
+      "title": "England suffer injury scare as Root goes off on opening day against South Africa",
+      "published_at": "2026-12-26T15:57:12-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "An injury scare to captain Joe Root was the one lowlight of a solid opening day for England in their second Test against South Africa.",
+      "byline": "",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.951,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "f619a61ada3cb740f4cf62bc85cddce7dbc5b994",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "published_at": "2026-12-26T15:47:28-05:00",
+      "section": "Al Jazeera",
+      "source": "Al Jazeera",
+      "country": "Qatar",
+      "summary_auto": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+      "byline": "",
+      "feed_key": "aljazeera",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.0,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "cc276c3a5525d44711a4de14721cc68daa381f50",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "published_at": "2026-12-26T15:45:16-05:00",
+      "section": "BBC",
+      "source": "BBC",
+      "country": "United Kingdom",
+      "summary_auto": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "byline": "",
+      "feed_key": "bbc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.827,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "d2987c02c183a38414e66b405ebeb108a0f696dd",
+      "url": "https://www.cbc.ca/news/canada/nova-scotia/ns-maple-syrup-warm-weather-9.7475059?cmp=rss",
+      "title": "Warm spell could sour Nova Scotia's maple syrup season",
+      "published_at": "2026-12-26T15:39:53-05:00",
+      "section": "Top Stories",
+      "source": "CBC News",
+      "country": "Canada",
+      "summary_auto": "Warm weather, including some double-digit highs, is raising concerns over Nova Scotia's next maple syrup harvest.",
+      "byline": "Colin North",
+      "feed_key": "top_stories",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.421,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "8ba91605f8304c48e17501984a7e7d2f25bd6d88",
+      "url": "https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624",
+      "title": "Defending line honours champ leads Sydney Hobart fleet",
+      "published_at": "2026-12-26T15:34:58-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "Defending line honours champion Tribeca Loyal is leading the Sydney Hobart fleet as the yachts make their way along the New South Wales south coast.",
+      "byline": "Adam Langenberg",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.948,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "98abf65f285f261b8482129b3436724c7279fda1",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "published_at": "2026-12-26T15:33:37-05:00",
+      "section": "BBC",
+      "source": "BBC",
+      "country": "United Kingdom",
+      "summary_auto": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+      "byline": "",
+      "feed_key": "bbc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.494,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "afd3ed68b8324e085be8da100b6972144a527a03",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379421/man-kills-4-including-3-children-florida-stabbing",
+      "title": "Man kills 4, including 3 children, in Florida stabbing",
+      "published_at": "2026-12-26T15:24:59-05:00",
+      "section": "South China Morning Post",
+      "source": "South China Morning Post",
+      "country": "Hong Kong, China",
+      "summary_auto": "A man stabbed a woman and three children to death in a Florida flat on Saturday morning and then tried to kill himself, police said. Two other children survived and are being treated at a hospital. The man also survived what police said were self-inflicted stab wounds and remains at a hospital.",
+      "byline": "Associated Press",
+      "feed_key": "scmp",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.922,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "e7622979c9bca21b64d21b8cc9e90b6e3c7133e1",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "published_at": "2026-12-26T15:22:46-05:00",
+      "section": "Al Jazeera",
+      "source": "Al Jazeera",
+      "country": "Qatar",
+      "summary_auto": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "byline": "",
+      "feed_key": "aljazeera",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.202,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "c462d37e57fe96ef63a8e0dc55269908fd133739",
+      "url": "https://www.abc.net.au/news/2026-12-27/tree-change-flower-farm-mirboo-south-gippsland/107488308",
+      "title": "Upcycling to slow down at tree changer's South Gippsland farm",
+      "published_at": "2026-12-26T15:13:06-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "Living her best, low-cost, luscious life, tree changer Natasha Wood is creating an organic flower farm, events and accommodation business almost entirely from recycled, upcycled and repurposed materials.",
+      "byline": "Rachael Lucas",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.751,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "6a6a2507c7862a6955fa22c0bd364566dc298316",
+      "url": "https://www.abc.net.au/news/2026-12-27/craig-overton-catch-helps-melbourne-stars/107538656",
+      "title": "English import takes screamer to help Stars in Boxing Day BBL upset",
+      "published_at": "2026-12-26T15:09:49-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "Craig Overton takes one of the best catches this summer in the Stars' win over the Scorchers in Perth.",
+      "byline": "",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.844,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "b619ef40505b00907e886581b2d68a6913e9c704",
+      "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+      "title": "Israeli military says it struck senior Hezbollah member",
+      "published_at": "2026-12-26T15:04:11-05:00",
+      "section": "The Hindu",
+      "source": "The Hindu",
+      "country": "India",
+      "summary_auto": "The strike in the ‌Mount Lebanon ​area was the closest ⁠to the capital since Israel ‌and Hezbollah agreed to a U.S.-brokered ceasefire in June",
+      "byline": "",
+      "feed_key": "thehindu",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.103,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "a153cf373149d7cffac89fe845f9f937c7da9e88",
+      "url": "https://mexiconewsdaily.com/opinion/state-punish-writer-published-work/",
+      "title": "Opinion: Can the state punish a writer for published work?",
+      "published_at": "2026-12-26T15:00:43-05:00",
+      "section": "Mexico News Daily",
+      "source": "Mexico News Daily",
+      "country": "Mexico",
+      "summary_auto": "The writer of a vampire novel was recently arrested in Jalisco, not for committing a crime ... but for allegedly inspiring one. It's an outrageous assertion, writes Sarah DeVries. The post  Opinion: Can the state punish a writer for published work? appeared first on  Mexico News Daily",
+      "byline": "Sarah DeVries",
+      "feed_key": "mexiconewsdaily",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "Opinion",
+        "sentiment": -0.881,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "0c57209ffe56026ee3d90c754a35bf12882200ff",
+      "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+      "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+      "published_at": "2026-12-26T14:56:06-05:00",
+      "section": "South China Morning Post",
+      "source": "South China Morning Post",
+      "country": "Hong Kong, China",
+      "summary_auto": "A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said on Saturday. The incident happened at the state house of the state government where locals were gathered to receive a food handout. This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar. “We lost 20 women because of the pushing and...",
+      "byline": "Associated Press",
+      "feed_key": "scmp",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.972,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "aeb071bd5896fda06033734af63274156d607290",
+      "url": "https://dailytrust.com/rainbow-coalition-under-threat-in-kwara-pdp-candidate-warns-tinubu/",
+      "title": "‘Rainbow Coalition Under Threat in Kwara’, PDP Candidate Warns Tinubu",
+      "published_at": "2026-12-26T14:50:29-05:00",
+      "section": "Daily Trust",
+      "source": "Daily Trust",
+      "country": "Nigeria",
+      "summary_auto": "The National Rainbow Coalition’s push for a united political front ahead of President Bola Tinubu’s 2027 re-election bid has come under fresh pressure in Kwara State following allegations of political intimidation involving the Elemona of Ilemona, Oba Nurudeen Yusuf Alowonle. While the Peoples Democratic Party (PDP) has accused the traditional ruler and his elder brother, […]",
+      "byline": "Mumini AbdulKareem, Ilorin",
+      "feed_key": "dailytrust",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.494,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "44ab58b23187fb7f1e8d7f2889c82aca55c597ab",
+      "url": "https://www.abc.net.au/news/2026-12-27/hobart-stadium-contract-details-heavily-redacted/107537838",
+      "title": "Hobart stadium contract posted online, but 1,000 pages blacked out",
+      "published_at": "2026-12-26T14:48:31-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "The contract for Hobart’s new $1.25 billion stadium has been published online, but more than two-thirds of the 1,453-page document have been blacked out – and some details could remain secret until 2042.",
+      "byline": "Jano Gibson",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.0,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "5d1eb018a93c51c934e36006242122bc2fed1a09",
+      "url": "https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628",
+      "title": "Shark drone surveillance technology 'refined' as swimmers urged to stay safe",
+      "published_at": "2026-12-26T14:48:05-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "There is no evidence of an increase in overall shark numbers, but their behaviour has changed, a marine ecology professor says, as authorities ask beachgoers to take safety precautions.",
+      "byline": "Danuta Kozaki",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.691,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "d4e8a650412b56778749dacadea20cce8644742a",
+      "url": "https://dailytrust.com/stampede-gombe-police-direct-organisers-to-seek-clearance-before-giveaways/",
+      "title": "Stampede: Gombe Police Direct Organisers To Seek Clearance Before Giveaways",
+      "published_at": "2026-12-26T14:43:30-05:00",
+      "section": "Daily Trust",
+      "source": "Daily Trust",
+      "country": "Nigeria",
+      "summary_auto": "The Gombe State Police Command has urged individuals, groups and organisations planning public events and giveaway programmes to notify the police in advance to ensure adequate security and effective crowd control. In a public safety advisory issued on Saturday by the Police Public Relations Officer (PPRO), DSP Buhari Abdullahi, the command said the directive follows […]",
+      "byline": "Haruna Gimba Yaya",
+      "feed_key": "dailytrust",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.84,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "b76f39a3635e59a4a09b28a4640b9d4d71194b7b",
+      "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+      "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+      "published_at": "2026-12-26T14:35:39-05:00",
+      "section": "France 24",
+      "source": "France 24",
+      "country": "France",
+      "summary_auto": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese authorities, who are seeking to disarm the Iran-backed group.",
+      "byline": "FRANCE 24",
+      "feed_key": "france24",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.296,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "2afc317a85c4a6a8405e7ef7dadd64b936438e9c",
+      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "published_at": "2026-12-26T14:31:34-05:00",
+      "section": "Al Jazeera",
+      "source": "Al Jazeera",
+      "country": "Qatar",
+      "summary_auto": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+      "byline": "",
+      "feed_key": "aljazeera",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.421,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "d4db13b0e96ac800386a15c1779de6af523d3941",
+      "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+      "title": "US military tight-lipped after warship spotted off Cuba’s coast",
+      "published_at": "2026-12-26T14:13:34-05:00",
+      "section": "South China Morning Post",
+      "source": "South China Morning Post",
+      "country": "Hong Kong, China",
+      "summary_auto": "The US military shared little information when asked about a US warship spotted off the coast of Cuba, according to a US media report on Saturday. “US Southern Command is conducting a series of maritime and amphibious training events in the Caribbean, including in the vicinity of US Naval Station Guantanamo Bay, Cuba,” the regional command told broadcaster ABC News.",
+      "byline": "dpa",
+      "feed_key": "scmp",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.0,
+        "subjectivity_hint": "high"
+      }
+    },
+    {
+      "id": "264e820c382a9255e6dc908ae798376833a6b9ce",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "title": "Can the US block China’s access to AI chips?",
+      "published_at": "2026-12-26T14:04:00-05:00",
+      "section": "Al Jazeera",
+      "source": "Al Jazeera",
+      "country": "Qatar",
+      "summary_auto": "Trump says he will sign a bill tightening export controls.",
+      "byline": "",
+      "feed_key": "aljazeera",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.44,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "968361bcd57a13b0807d1a93a7c6507b02584523",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
+      "title": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
+      "published_at": "2026-12-26T14:04:00-05:00",
+      "section": "Agência Brasil",
+      "source": "Agência Brasil",
+      "country": "Brazil",
+      "summary_auto": "Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026 . A premiação é uma realização do jornal  El País , do Uruguai. Os atletas do time paulista disputam a honraria com os argentinos Lionel Messi, do Inter Miami, e Leandro Paredes, do Boca Juniors. O vencedor será conhecido no dia 31 de dezembro. O último ganhador brasileiro foi Luiz Henrique, destaque do Botafogo em 2024.",
+      "byline": "Juliano Justo – repórter da EBC",
+      "feed_key": "agenciabrasil",
+      "language": "pt",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.296,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "48bf71ab2064bc6b91adc637bd6a3d557c1d9a16",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "published_at": "2026-12-26T14:03:59-05:00",
+      "section": "BBC",
+      "source": "BBC",
+      "country": "United Kingdom",
+      "summary_auto": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "byline": "",
+      "feed_key": "bbc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.908,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "798f23b8fca2413616a4154bd0d476a2a91e0369",
+      "url": "https://www.cbc.ca/sports/hockey/pwhl/pwhl-on-boxing-day-ottawa-charge-montreal-victoire-9.7475028?cmp=rss",
+      "title": "Leslie's OT winner lifts Charge past Victoire for 3-2 victory",
+      "published_at": "2026-12-26T14:02:04-05:00",
+      "section": "Top Stories",
+      "source": "CBC News",
+      "country": "Canada",
+      "summary_auto": "Rebecca Leslie scored 50 seconds into overtime as the Ottawa Charge defeated the Montreal Victoire 3-2 in a Walter Cup final rematch on Saturday at Place Bell.",
+      "byline": "Jared Book",
+      "feed_key": "top_stories",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.178,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "6164aa137bfbb6961fb8f154349554a3762d3d6c",
+      "url": "https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982",
+      "title": "Soft plastics recycling 'crisis' as processors face raw material shortage",
+      "published_at": "2026-12-26T13:57:58-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "With operations cut back to just two days a week, Australia’s largest soft plastics recycler says it could close if the supply of raw material to process did not increase.",
+      "byline": "Emma Siossian and Lauren Bohane",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.847,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "9542be2f4e6a3e990d2037f0b4c48513997e9508",
+      "url": "https://dailytrust.com/stampedes-no-nigerian-should-die-while-receiving-help-tinubu/",
+      "title": "Stampedes: No Nigerian should die while receiving ‘help’ – Tinubu",
+      "published_at": "2026-12-26T13:57:26-05:00",
+      "section": "Daily Trust",
+      "source": "Daily Trust",
+      "country": "Nigeria",
+      "summary_auto": "President Bola Ahmed Tinubu has extended condolences to the families of persons who lost their lives in stampedes in Calabar, Cross River and Bauchi States, on Friday and Saturday, respectively. Daily Trust had reported that at least 22 people were confirmed dead and 12 others injured on Friday following stampedes during the distribution of rice […]",
+      "byline": "Rilwan Muhammad",
+      "feed_key": "dailytrust",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.866,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "e464d0424b2f2f8a2a514ee85e87dd925d0ecd07",
+      "url": "https://www.abc.net.au/news/2026-12-27/solo-travel-while-in-relationship-challenges/107424308",
+      "title": "'What about your partner?': Travellers say going solo still brings scrutiny",
+      "published_at": "2026-12-26T13:52:40-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "Despite rising interest in solo travel, the reality of couples taking separate trips abroad still raises eyebrows.",
+      "byline": "Angelica Silva and Libby Hogan",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.357,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "7f5064d1dbec032041ff03f187885e8a24ae901a",
+      "url": "https://www.abc.net.au/news/2026-12-27/royal-2026-prince-harry-andrew-king-charles/107533776",
+      "title": "Windsors weather a wild year of scandal, return and recovery",
+      "published_at": "2026-12-26T13:49:00-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "Members of the royal family were never far from the headlines in 2026, even as King Charles tried his best to keep calm and carry on.",
+      "byline": "Syan Vallance",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.557,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "7f1dcdbbf0438d8243283fb5e26f0d78638559dc",
+      "url": "https://www.abc.net.au/news/2026-12-27/what-labor-summer-of-discontent-means-for-albanese/107535030",
+      "title": "What Labor's summer of discontent means for Albanese",
+      "published_at": "2026-12-26T13:44:54-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "When parliament resumes, there will be little more than a year until the next federal election is due, and even less time for the prime minister to pursue policies that address the challenges Australia now faces.",
+      "byline": "Clare Armstrong",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.077,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "914a6acc6f118148294840a4bc2bf12d7ae3d776",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "published_at": "2026-12-26T13:44:12-05:00",
+      "section": "Al Jazeera",
+      "source": "Al Jazeera",
+      "country": "Qatar",
+      "summary_auto": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+      "byline": "",
+      "feed_key": "aljazeera",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.691,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "20f7e156cbcae04dd1b1b3c1803f67178a746994",
+      "url": "https://dailynewsegypt.com/2026/12/26/cairo-condemns-lake-chad-attack-that-killed-56-chadian-soldiers/",
+      "title": "Cairo condemns Lake Chad attack that killed 56 Chadian soldiers",
+      "published_at": "2026-12-26T13:43:45-05:00",
+      "section": "Daily News Egypt",
+      "source": "Daily News Egypt",
+      "country": "Egypt",
+      "summary_auto": "Egypt has condemned a terrorist attack on Chadian troops in the Lake Chad region, which Chad’s army says killed 56 soldiers and wounded 145. The army blamed Boko Haram for the attack on a military patrol near the border with Niger on Thursday. Army spokesman General Chanane Issakha Acheikh said on national television that three […] \n The post  Cairo condemns Lake Chad attack that killed 56 Chadian soldiers  first appeared on  Dailynewsegypt .",
+      "byline": "Daily News Egypt",
+      "feed_key": "dailynewsegypt",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.992,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "9c5e34415569aa376d845e79de0b6b0ae2287f14",
+      "url": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556",
+      "title": "'My heart sank': Family loses $7k in Booking.com scam",
+      "published_at": "2026-12-26T13:42:33-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "As Australians head off on summer getaways, sophisticated scams are exploiting genuine accommodation reservations and fooling travellers.",
+      "byline": "Kristy Sexton-McGrath",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.765,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "231a4fe268ab6f65284055655cbe57f5bc6c5a48",
+      "url": "https://www.scmp.com/news/world/americas/article/3379418/brazils-lula-return-davos-after-20-years-push-multilateralism",
+      "title": "Brazil’s Lula to return to Davos after 20 years in push for multilateralism",
+      "published_at": "2026-12-26T13:40:20-05:00",
+      "section": "South China Morning Post",
+      "source": "South China Morning Post",
+      "country": "Hong Kong, China",
+      "summary_auto": "Brazilian President Luiz Inacio Lula da Silva said ⁠on Saturday he ⁠would attend the World Economic Forum’s ⁠annual meeting in Davos, Switzerland, for the first time in two decades, where he plans to advocate for multilateralism, according to a person familiar with the plans. Speaking during a live broadcast, Lula said he had ‌planned to attend the forum in 2010 but had been unable to do so because of health issues. He last attended in 2007. “Now I’m returning to Davos,” he said. “I’m going...",
+      "byline": "Reuters",
+      "feed_key": "scmp",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.0,
+        "subjectivity_hint": "high"
+      }
+    },
+    {
+      "id": "bda362e41eb3e602920a41e6f068e646fb03acc3",
+      "url": "https://dailynewsegypt.com/2026/12/26/parliament-to-discuss-new-customs-facilitation-measures-within-days-finance-minister/",
+      "title": "Parliament to discuss new customs facilitation measures within days: Finance minister",
+      "published_at": "2026-12-26T13:32:36-05:00",
+      "section": "Daily News Egypt",
+      "source": "Daily News Egypt",
+      "country": "Egypt",
+      "summary_auto": "Finance Minister Ahmed Kouchouk said that the House of Representatives will discuss new customs facilitation measures within days, as the government seeks to reduce customs clearance times and costs, encourage production and exports, and simplify procedures. The measures will also focus on standardising customs procedures, expanding pre-clearance arrangements, and encouraging transit trade.",
+      "byline": "Daily News Egypt",
+      "feed_key": "dailynewsegypt",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.772,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "88947de47379bbe5d0c91f90153448af0b8d1ca4",
+      "url": "https://www.abc.net.au/news/2026-12-27/hard-quiz-tournament-weekly-trivia-tom-gleeson/107477412",
+      "title": "It's Hard Quiz tournament time",
+      "published_at": "2026-12-26T13:30:00-05:00",
+      "section": "ABC News",
+      "source": "ABC News",
+      "country": "Australia",
+      "summary_auto": "Five rounds, 50 questions, one shot at glory. I'd say good luck but you know I don't mean it.",
+      "byline": "",
+      "feed_key": "abc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.612,
+        "subjectivity_hint": "high"
+      }
+    },
+    {
+      "id": "836ed3c6ec27a5c314f3b90461491a3ed9e7b02f",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "published_at": "2026-12-26T13:27:47-05:00",
+      "section": "BBC",
+      "source": "BBC",
+      "country": "United Kingdom",
+      "summary_auto": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "byline": "",
+      "feed_key": "bbc",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.84,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "0a4a33d3c2749613c8cb18399a6dccbdd7c61d94",
+      "url": "https://dailynewsegypt.com/2026/12/26/issa-calls-for-closer-business-university-ties-to-lift-productivity-and-jobs/",
+      "title": "Issa calls for closer business-university ties to lift productivity and jobs",
+      "published_at": "2026-12-26T13:27:45-05:00",
+      "section": "Daily News Egypt",
+      "source": "Daily News Egypt",
+      "country": "Egypt",
+      "summary_auto": "Egypt must link education more closely to the labour market to raise productivity and support the economy, Deputy Prime Minister for Economic Affairs Hussein Issa has said.",
+      "byline": "Daily News Egypt",
+      "feed_key": "dailynewsegypt",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.402,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
+      "id": "dbd7a995f92546d48c58c3b86c9eb3f93504d4dd",
+      "url": "https://dailytrust.com/troops-kill-lakurawa-terrorists-recover-rifles-motorcycles-in-sokoto/",
+      "title": "Troops kill Lakurawa terrorists, recover rifles, motorcycles in Sokoto",
+      "published_at": "2026-12-26T13:25:33-05:00",
+      "section": "Daily Trust",
+      "source": "Daily Trust",
+      "country": "Nigeria",
+      "summary_auto": "Troops of the 8 Division, Sector 2, Operation Fansan Yamma, have raided a Lakurawa terrorists’ camp in Tangaza Local Government Area of Sokoto State, neutralising some of the terrorists and recovering weapons and other items. The operation was carried out on December 26, 2026, following credible intelligence about the presence of terrorist elements at a […]",
+      "byline": "Abubakar Auwal",
+      "feed_key": "dailytrust",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.961,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "824f45e83c21cd8d2d15c22fec4febf1fef257d4",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+      "title": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+      "published_at": "2026-12-26T13:24:00-05:00",
+      "section": "Agência Brasil",
+      "source": "Agência Brasil",
+      "country": "Brazil",
+      "summary_auto": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido da Procuradoria-Geral da República (PGR) para afastá-lo da relatoria do caso Master. >>Confira decisão do STF   \n\n  Notícias relacionadas:    PGR pede que Fachin reassuma relatoria do caso Master. Mais 57 condenados pelos atos golpistas têm pena reduzida.",
+      "byline": "Luiz Claudio Ferreira - Repórter da Agência Brasil",
+      "feed_key": "agenciabrasil",
+      "language": "pt",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.44,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "88a98ec5955bb60c4f8657c2eaadfb2b5a553294",
+      "url": "https://dailynewsegypt.com/2026/12/26/abdelatty-orders-consular-support-for-family-of-egyptian-killed-in-riyadh-attack/",
+      "title": "Abdelatty orders consular support for family of Egyptian killed in Riyadh attack",
+      "published_at": "2026-12-26T13:23:47-05:00",
+      "section": "Daily News Egypt",
+      "source": "Daily News Egypt",
+      "country": "Egypt",
+      "summary_auto": "Foreign Minister Badr Abdelatty has instructed Egypt’s embassy and consulate in Riyadh to move quickly to support the family of an Egyptian woman killed in a missile attack on the Saudi capital on Saturday. The mission was told to contact the family and her husband, who is receiving medical care, check on his health and […] \n The post  Abdelatty orders consular support for family of Egyptian killed in Riyadh attack  first appeared on  Dailynewsegypt .",
+      "byline": "Daily News Egypt",
+      "feed_key": "dailynewsegypt",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.926,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "98dc27128e7b07b94d7d6428428ec87026569f80",
+      "url": "https://www.thehindu.com/news/international/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism/article71860184.ece",
+      "title": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
+      "published_at": "2026-12-26T13:20:13-05:00",
+      "section": "The Hindu",
+      "source": "The Hindu",
+      "country": "India",
+      "summary_auto": "Speaking during a live broadcast, Mr. Lula said he had planned to attend the forum in 2010 but ‌was unable to do so because of health issues. He last attended in 2007",
+      "byline": "",
+      "feed_key": "thehindu",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.0,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "81a98a3a0a059ffd97c5e2e722446845fe8f7f0d",
+      "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+      "title": "Israeli strikes on Gaza kill at least 11, including child",
+      "published_at": "2026-12-26T13:17:40-05:00",
+      "section": "France 24",
+      "source": "France 24",
+      "country": "France",
+      "summary_auto": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government took office on December 10, according to the territory's health ministry.",
+      "byline": "FRANCE 24",
+      "feed_key": "france24",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.961,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "c0cca005611bcf8b21b73274cf3a597b659e7b5f",
+      "url": "https://dailynewsegypt.com/2026/12/26/finance-ministry-taps-bibliotheca-alexandrina-to-document-fiscal-history-ahead-of-museum-opening/",
+      "title": "Finance ministry taps Bibliotheca Alexandrina to document fiscal history ahead of museum opening",
+      "published_at": "2026-12-26T13:12:23-05:00",
+      "section": "Daily News Egypt",
+      "source": "Daily News Egypt",
+      "country": "Egypt",
+      "summary_auto": "The Ministry of Finance has signed a cooperation protocol with the Bibliotheca Alexandrina to document the history of Egypt’s public finances, as the ministry prepares to open its own museum in 2027.",
+      "byline": "Daily News Egypt",
+      "feed_key": "dailynewsegypt",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.0,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "ecdeaa1fce6b24ac55357400e8a9037ba02e986b",
+      "url": "https://dailynewsegypt.com/2026/12/26/egypt-establishes-intellectual-property-unit-to-protect-museums-archaeological-sites/",
+      "title": "Egypt establishes intellectual property unit to protect museums, archaeological sites",
+      "published_at": "2026-12-26T13:01:06-05:00",
+      "section": "Daily News Egypt",
+      "source": "Daily News Egypt",
+      "country": "Egypt",
+      "summary_auto": "Egypt’s Ministry of Tourism and Antiquities has established a new unit to oversee intellectual property rights, aiming to strengthen the institutional and commercial identity of the country’s museums and archaeological sites and maximise their economic value.",
+      "byline": "Daily News Egypt",
+      "feed_key": "dailynewsegypt",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.917,
+        "subjectivity_hint": "low"
+      }
+    },
     {
       "id": "8069064673630b370c9e276460808c9adede75fa",
       "url": "https://mexiconewsdaily.com/mnd-intelligence/mnd-news-quiz-week-december-26th/",
@@ -61,6 +1334,82 @@
       }
     },
     {
+      "id": "0930823d5e6e4e0b24622f0fad6465087f2395d0",
+      "url": "https://dailytrust.com/bauchi-prp-guber-candidate-mourns-stampede-victims-demands-probe/",
+      "title": "Bauchi PRP guber candidate mourns stampede victims, demands probe",
+      "published_at": "2026-12-26T12:57:07-05:00",
+      "section": "Daily Trust",
+      "source": "Daily Trust",
+      "country": "Nigeria",
+      "summary_auto": "The governorship candidate of the Peoples Redemption Party (PRP) in Bauchi State, Senator Shehu Buba Umar, has expressed profound sadness over the tragic stampede at the Government House on Saturday. The incident, which reportedly claimed the lives of about 20 people, mostly women and children, occurred when a Christian community paid homage to the governor […]",
+      "byline": "Hassan Ibrahim",
+      "feed_key": "dailytrust",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.926,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "b4aae85d55a27d43bbbc07ffdbe8db1ea9cbc2f2",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "published_at": "2026-12-26T12:54:47-05:00",
+      "section": "Al Jazeera",
+      "source": "Al Jazeera",
+      "country": "Qatar",
+      "summary_auto": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+      "byline": "",
+      "feed_key": "aljazeera",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.912,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "0c5d7a7ad85d9edab070b8f0e3ebeaf47ff6e465",
+      "url": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
+      "title": "World in 2026: A year of fire, fury, fall and freeze",
+      "published_at": "2026-12-26T12:51:17-05:00",
+      "section": "The Hindu",
+      "source": "The Hindu",
+      "country": "India",
+      "summary_auto": "From the U.S.-Israel war on Iran and the continuing conflict in Ukraine to Europe’s protest wave and the rise of the far right, Netanyahu’s fall in Israel and the U.S.-China summits that produced a trade truce, the world saw disruptions deepen even as the great powers maintained a fragile stability",
+      "byline": "",
+      "feed_key": "thehindu",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.886,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "b28b2f006b877f03af187c605a50b1ce6e1b4b42",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
+      "title": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+      "published_at": "2026-12-26T12:51:00-05:00",
+      "section": "Agência Brasil",
+      "source": "Agência Brasil",
+      "country": "Brazil",
+      "summary_auto": "O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante  live  nas redes sociais, mais dois nomes que vão compor sua equipe de ministros a partir de 2027. Um deles é o presidente nacional do PSD, Gilberto Kassab, ex-prefeito de São Paulo, que ocupará o Ministério das Cidades. O outro é Fátima Bezerra (PT), governadora do Rio Grande Norte em fim de mandato, indicada para o Ministério das Mulheres.",
+      "byline": "Pedro Rafael Vilela – Repórter da Agência Brasil",
+      "feed_key": "agenciabrasil",
+      "language": "pt",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.0,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
       "id": "0a32c4f91717f11733be7b8cc26edb5d94dbff11",
       "url": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
       "title": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
@@ -76,6 +1425,82 @@
       "bias_heuristic": {
         "article_type": "News",
         "sentiment": -0.952,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "1c15b678ff3b9873d225902dd63231f26cef206f",
+      "url": "https://dailytrust.com/christmas-over-3000-idps-get-relief-materials-in-edo/",
+      "title": "Christmas: Over 3,000 IDPs Get Relief Materials in Edo",
+      "published_at": "2026-12-26T12:44:53-05:00",
+      "section": "Daily Trust",
+      "source": "Daily Trust",
+      "country": "Nigeria",
+      "summary_auto": "A former governorship aspirant in Edo State, Kenneth Imasuagbon, has donated food items and other relief materials to displaced persons at the Internally Displaced Persons (IDP) camp in Uhogua, Ovia South-West Local Government Area of the state, for Christmas celebration. Presenting the items to the camp, Imasuagbon said the gesture was aimed at ensuring that […]",
+      "byline": "Usman A. Bello, Benin City",
+      "feed_key": "dailytrust",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": 0.807,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "3e66ddce4ab6c45624aa335a98d50183cb2b6596",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
+      "title": "Programação leva público ao Museu da Imagem e do Som no Rio",
+      "published_at": "2026-12-26T12:37:00-05:00",
+      "section": "Agência Brasil",
+      "source": "Agência Brasil",
+      "country": "Brazil",
+      "summary_auto": "O Museu da Imagem e do Som do Rio (MIS) continua até 31 de janeiro com a Temporada de Encontros e Memórias. Neste sábado (26), às 16h, o historiador, escritor e compositor Luiz Antônio Simas apresenta a aula aberta  Brasilidades, a cultura como caminho da transformação social. A entrada é gratuita. O escritor vai abordar os \"saberes que nascem nas ruas, nos terreiros, nas quadras e nos botequins como formas de inteligência e conhecimento\".",
+      "byline": "Cristina Indio do Brasil - Repórter da Agência Brasil",
+      "feed_key": "agenciabrasil",
+      "language": "pt",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.296,
+        "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "e191434b58c01f7f3259d6f875bb0a80c83629b5",
+      "url": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
+      "title": "‘Even if the struggle to safeguard our country costs me my life, I have no fear’: Sheikh Hasina",
+      "published_at": "2026-12-26T12:31:41-05:00",
+      "section": "The Hindu",
+      "source": "The Hindu",
+      "country": "India",
+      "summary_auto": "Dhaka sends team headed by the ICT Chief Prosecutor to arrest Ms. Hasina and her team at border crossing in Jessore; the ICT has issued a death sentence against the deposed PM, who dismissed it as a “kangaroo trial”",
+      "byline": "",
+      "feed_key": "thehindu",
+      "language": "en",
+      "first_seen_at": "2026-12-26T13:07:17.014757-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.784,
+        "subjectivity_hint": "high"
+      }
+    },
+    {
+      "id": "a7fc2bc2eb022d71e2287348f9dc27c5287855d2",
+      "url": "https://dailytrust.com/many-feared-dead-in-stampede-at-bauchi-government-house/",
+      "title": "Many feared dead in stampede at Bauchi government house",
+      "published_at": "2026-12-26T12:30:49-05:00",
+      "section": "Daily Trust",
+      "source": "Daily Trust",
+      "country": "Nigeria",
+      "summary_auto": "Many people are suspected to have lost their lives, while dozens of others sustained varying degrees of injuries in a stampede at the Bauchi State Government House during a Christmas homage to Governor Bala Mohammed. Daily Trust gathered from hospital sources that about 20 women had been declared dead following the stampede. According to the […]",
+      "byline": "Hassan Ibrahim",
+      "feed_key": "dailytrust",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.964,
         "subjectivity_hint": "low"
       }
     },
@@ -153,6 +1578,25 @@
         "article_type": "News",
         "sentiment": -0.625,
         "subjectivity_hint": "low"
+      }
+    },
+    {
+      "id": "15ea656ec9d05869b0284ed012e4286db1a8ece8",
+      "url": "https://dailynewsegypt.com/2026/12/26/gold-prices-in-egypt-fall-egp-180-in-one-week-gold-bullion/",
+      "title": "Gold prices in Egypt fall EGP 180 in one week: Gold Bullion",
+      "published_at": "2026-12-26T12:12:02-05:00",
+      "section": "Daily News Egypt",
+      "source": "Daily News Egypt",
+      "country": "Egypt",
+      "summary_auto": "Gold prices in Egypt declined for the second consecutive week, driven by continued losses in international gold prices and a drop in the US dollar exchange rate against the Egyptian pound, according to Gold Bullion. The price of 21-karat gold fell by 3.1% over the past week, losing EGP 180 per gram to close at […] \n The post  Gold prices in Egypt fall EGP 180 in one week: Gold Bullion  first appeared on  Dailynewsegypt .",
+      "byline": "Daily News Egypt",
+      "feed_key": "dailynewsegypt",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.751,
+        "subjectivity_hint": "medium"
       }
     },
     {
@@ -1087,6 +2531,25 @@
       }
     },
     {
+      "id": "bb75024f98b5091073cf9296f447e0a420b7a5d1",
+      "url": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997?cmp=rss",
+      "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
+      "published_at": "2026-12-26T09:42:59-05:00",
+      "section": "Canada",
+      "source": "CBC News",
+      "country": "Canada",
+      "summary_auto": "Rogers says it has identified a cybersecurity incident that may impact some of its internet and television customers.",
+      "byline": "",
+      "feed_key": "canada",
+      "language": "en",
+      "first_seen_at": "2026-12-26T17:46:24.888594-05:00",
+      "bias_heuristic": {
+        "article_type": "News",
+        "sentiment": -0.103,
+        "subjectivity_hint": "medium"
+      }
+    },
+    {
       "id": "284c5064584a7579bcb114e2ffb776b5b621ec14",
       "url": "https://www.scmp.com/news/hong-kong/article/3379412/thai-prime-minister-anutin-visits-hong-kongs-che-kung-temple-private-trip",
       "title": "Thai prime minister Anutin visits Hong Kong’s Che Kung Temple on private trip",
@@ -1450,7 +2913,7 @@
     {
       "id": "8893567b161f2c63d340d6c5fe9ece43bce48874",
       "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
       "published_at": "2026-12-26T08:13:59-05:00",
       "section": "Al Jazeera",
       "source": "Al Jazeera",
@@ -1862,25 +3325,6 @@
       "bias_heuristic": {
         "article_type": "News",
         "sentiment": 0.0,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "e191434b58c01f7f3259d6f875bb0a80c83629b5",
-      "url": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
-      "title": "Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her",
-      "published_at": "2026-12-26T07:07:51-05:00",
-      "section": "The Hindu",
-      "source": "The Hindu",
-      "country": "India",
-      "summary_auto": "Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents",
-      "byline": "",
-      "feed_key": "thehindu",
-      "language": "en",
-      "first_seen_at": "2026-12-26T13:07:17.014757-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.726,
         "subjectivity_hint": "low"
       }
     },
@@ -3825,19 +5269,19 @@
     {
       "id": "bacffbe693f2d288c0266c9f5b2cf96e68ee0460",
       "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-      "title": "Ukraine war live: Russian strikes on Kyiv leave more than 3,000 residential buildings without heat",
+      "title": "Polish army says airspace breached by Russian drone",
       "published_at": "2026-12-26T01:05:34-05:00",
       "section": "France 24",
       "source": "France 24",
       "country": "France",
-      "summary_auto": "More than 3,000 residential apartment blocks in Kyiv were left without heat in near-freezing temperatures after Russia launched an attack \"less than an hour\" after a 48-hour Christmas ceasefire ended, President Volodymyr Zelensky said on Saturday. The strikes on Ukraine's capital killed at least one person and wounded 13 others. Follow our liveblog for the latest developments.",
+      "summary_auto": "A Russian drone breached Polish airspace on Saturday, the Polish army said, amid rising tensions on NATO's eastern ​flank after ‌a series of similar incidents. Earlier, Russian strikes on Ukraine's capital Kyiv killed at least one person and wounded 13 others after a 48-hour Christmas ceasefire ended. Read about the day’s events as they unfolded on our liveblog.",
       "byline": "FRANCE 24",
       "feed_key": "france24",
       "language": "en",
       "first_seen_at": "2026-12-26T02:18:11.059672-05:00",
       "bias_heuristic": {
         "article_type": "News",
-        "sentiment": -0.952,
+        "sentiment": -0.866,
         "subjectivity_hint": "medium"
       }
     },
@@ -33368,25 +34812,6 @@
       }
     },
     {
-      "id": "11c8aa83018143faabbb45a1b61ecda2fff3f8fe",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
-      "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
-      "published_at": "2026-12-22T15:27:52-05:00",
-      "section": "Al Jazeera",
-      "source": "Al Jazeera",
-      "country": "Qatar",
-      "summary_auto": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.",
-      "byline": "",
-      "feed_key": "aljazeera",
-      "language": "en",
-      "first_seen_at": "2026-12-22T18:48:34.872735-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.0,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
       "id": "6ab0253e7fb0697e7352f64d9c71285c9dcb20b1",
       "url": "https://www.abc.net.au/news/2026-12-23/akira-santillan-handed-seven-year-doping-ban-from-tennis/107530498",
       "title": "Former junior Aussie tennis hopeful cops seven-year doping ban",
@@ -33615,25 +35040,6 @@
       }
     },
     {
-      "id": "225f94c1da9a46587ce09f0514ece7e673a7cd51",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-      "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
-      "published_at": "2026-12-22T15:01:27-05:00",
-      "section": "Al Jazeera",
-      "source": "Al Jazeera",
-      "country": "Qatar",
-      "summary_auto": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
-      "byline": "",
-      "feed_key": "aljazeera",
-      "language": "en",
-      "first_seen_at": "2026-12-22T18:48:34.872735-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.0,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
       "id": "eeb87287662362ff87ce946ada1a12de2fb79d70",
       "url": "https://www.abc.net.au/news/2026-12-23/king-refurbishment-governors-retreat-hillview-estate/107507272",
       "title": "Historic 112-room governors' residence set for royal refurbishment",
@@ -33706,25 +35112,6 @@
       "bias_heuristic": {
         "article_type": "News",
         "sentiment": 0.945,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "b73f9c10a0487102f0e9b9a8f4482ee09dfd916d",
-      "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
-      "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-      "published_at": "2026-12-22T14:57:51-05:00",
-      "section": "Al Jazeera",
-      "source": "Al Jazeera",
-      "country": "Qatar",
-      "summary_auto": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
-      "byline": "",
-      "feed_key": "aljazeera",
-      "language": "en",
-      "first_seen_at": "2026-12-22T18:48:34.872735-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.67,
         "subjectivity_hint": "low"
       }
     },
@@ -33976,44 +35363,6 @@
       }
     },
     {
-      "id": "9f6df5a47f1162ecfc0ad0df1a0273e7464f2f5a",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
-      "title": "Can the war in Sudan widen into a regional conflict?",
-      "published_at": "2026-12-22T14:40:30-05:00",
-      "section": "Al Jazeera",
-      "source": "Al Jazeera",
-      "country": "Qatar",
-      "summary_auto": "Fighting spreads across the country causing more deaths and displacement.",
-      "byline": "",
-      "feed_key": "aljazeera",
-      "language": "en",
-      "first_seen_at": "2026-12-22T18:48:34.872735-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.827,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "a8dcb099df46c050d139c0599618cd6df47f679f",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
-      "title": "Jerusalem Daily: French FM visits Gaza crossing",
-      "published_at": "2026-12-22T14:39:23-05:00",
-      "section": "Al Jazeera",
-      "source": "Al Jazeera",
-      "country": "Qatar",
-      "summary_auto": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
-      "byline": "",
-      "feed_key": "aljazeera",
-      "language": "en",
-      "first_seen_at": "2026-12-22T18:48:34.872735-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.71,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
       "id": "d70277841ba2a16fa86cbb0c43515e7708a85f7e",
       "url": "https://dailytrust.com/pantami-loses-bid-to-stop-fresh-pdp-primaries-in-gombe/",
       "title": "Pantami loses bid to stop fresh PDP primaries in Gombe",
@@ -34128,25 +35477,6 @@
       }
     },
     {
-      "id": "b01460976885ef3759cdeef18c2235cccfbd1495",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
-      "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
-      "published_at": "2026-12-22T14:30:41-05:00",
-      "section": "Al Jazeera",
-      "source": "Al Jazeera",
-      "country": "Qatar",
-      "summary_auto": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
-      "byline": "",
-      "feed_key": "aljazeera",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.44,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
       "id": "8c7ff84dfff2ef9dd13950600fa190006a9676de",
       "url": "https://www.abc.net.au/news/2026-12-23/jake-fraser-mcgurk-hits-fastest-bbl-century/107530418",
       "title": "Fastest BBL century hit as Renegades beat Sixers in high-scoring SCG clash",
@@ -34201,25 +35531,6 @@
         "article_type": "News",
         "sentiment": -0.878,
         "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "09449d0fed7a0eeddd23a287dc03995442c7a361",
-      "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
-      "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
-      "published_at": "2026-12-22T14:25:15-05:00",
-      "section": "Al Jazeera",
-      "source": "Al Jazeera",
-      "country": "Qatar",
-      "summary_auto": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
-      "byline": "",
-      "feed_key": "aljazeera",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.026,
-        "subjectivity_hint": "medium"
       }
     },
     {
@@ -34413,25 +35724,6 @@
       }
     },
     {
-      "id": "75442e2d323145d22c8e68e24c72df87f936260f",
-      "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
-      "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
-      "published_at": "2026-12-22T14:15:10-05:00",
-      "section": "Al Jazeera",
-      "source": "Al Jazeera",
-      "country": "Qatar",
-      "summary_auto": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
-      "byline": "",
-      "feed_key": "aljazeera",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.718,
-        "subjectivity_hint": "high"
-      }
-    },
-    {
       "id": "faf2902b4077666543540434c4de7368f37603f5",
       "url": "https://www.cbc.ca/news/canada/edmonton/alta-shooting-death-9.7472022?cmp=rss",
       "title": "13-year-old boy charged with second-degree murder in woman's shooting death in west Edmonton",
@@ -34546,25 +35838,6 @@
       }
     },
     {
-      "id": "ec9d23ddf619039612cfda49669b12395e836dec",
-      "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
-      "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
-      "published_at": "2026-12-22T13:47:59-05:00",
-      "section": "Al Jazeera",
-      "source": "Al Jazeera",
-      "country": "Qatar",
-      "summary_auto": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
-      "byline": "",
-      "feed_key": "aljazeera",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.743,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
       "id": "f5390b92814e58f9d3459717b5e311eefe6f41ca",
       "url": "https://dailynewsegypt.com/2026/12/22/opinion-after-netanyahu-a-change-of-leadership-or-an-attempt-to-rebrand-the-occupation/",
       "title": "Opinion | After Netanyahu: A Change of Leadership, or an Attempt to Rebrand the Occupation?",
@@ -34603,25 +35876,6 @@
       }
     },
     {
-      "id": "91eba5df3fc9210418c6864065d590c70508dd93",
-      "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
-      "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
-      "published_at": "2026-12-22T13:38:08-05:00",
-      "section": "Al Jazeera",
-      "source": "Al Jazeera",
-      "country": "Qatar",
-      "summary_auto": "The former president has suggested he could be arrested too after several of his allies were detained.",
-      "byline": "",
-      "feed_key": "aljazeera",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.836,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
       "id": "a6c14aa911e8d4ce4d889357c6d6d31a01b2e1a8",
       "url": "https://www.abc.net.au/news/2026-12-23/jillian-segal-defends-antisemitism-royal-commission-report/107529504",
       "title": "Antisemitism envoy backs review into ABC, SBS after royal commission",
@@ -34637,25 +35891,6 @@
       "bias_heuristic": {
         "article_type": "News",
         "sentiment": 0.477,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
-      "id": "c75bdd3249eb0d37b41e511d4e0319ee5cf9ccca",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
-      "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-      "published_at": "2026-12-22T13:34:17-05:00",
-      "section": "Al Jazeera",
-      "source": "Al Jazeera",
-      "country": "Qatar",
-      "summary_auto": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation 'corrupt'.",
-      "byline": "",
-      "feed_key": "aljazeera",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.202,
         "subjectivity_hint": "medium"
       }
     },
@@ -34884,82 +36119,6 @@
       "bias_heuristic": {
         "article_type": "News",
         "sentiment": -0.784,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "9b1c2accf85ea2979dbab20604e3717b38d6f71a",
-      "url": "https://www.abc.net.au/news/2026-12-23/artificial-intelligence-2026-year-in-review/107526736",
-      "title": "As rogue AI agents plan a wedding, world leaders plan for further disruption",
-      "published_at": "2026-12-22T13:00:00-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "As 2026 draws to a close, the world's attention is focused on the acceleration of AI and the risks it poses. Given the pace of development in recent weeks, it seems anything is possible in 2027.",
-      "byline": "Cam Wilson",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.25,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "fab3eae4cdf333ff6b4e9691c0c889ed039eb4dc",
-      "url": "https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102",
-      "title": "Children are quitting sport earlier as families feel cost pinch",
-      "published_at": "2026-12-22T13:00:00-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.",
-      "byline": "Marnie Vinall",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.026,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "ccf36cd9fc149b67c95dd6ff533065c9aff6ad4b",
-      "url": "https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042",
-      "title": "Every federal MP to receive duress alarm and home security",
-      "published_at": "2026-12-22T13:00:00-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.",
-      "byline": "Clare Armstrong",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.637,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "5a54d94e2c41a634a66f2b6b1c5767bfbd4a22d7",
-      "url": "https://www.abc.net.au/news/2026-12-23/scam-kill-the-customers-australia-philippines/107457366",
-      "title": "How a scammer turned undercover informant",
-      "published_at": "2026-12-22T13:00:00-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "\"Daniel Walker\" convinced Australians to invest in a scam, then became a witness in an Australian court case.",
-      "byline": "Julian Fell and Gina McKeon",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.25,
         "subjectivity_hint": "low"
       }
     },
@@ -35283,25 +36442,6 @@
       "bias_heuristic": {
         "article_type": "News",
         "sentiment": -0.784,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "0b14aa0f5acf9ed7c7afaedf30031d9ed621727b",
-      "url": "https://www.abc.net.au/news/2026-12-23/andrew-mountbatten-windsor-attacker-convicted/107530308",
-      "title": "Man found guilty of threatening former prince Andrew Mountbatten-Windsor",
-      "published_at": "2026-12-22T12:03:17-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "Alex Jenkinson said he had driven nearly two hours to the former prince's Marsh Farm home with his Doberman dog to \"ascertain something\".",
-      "byline": "",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.735,
         "subjectivity_hint": "low"
       }
     },
@@ -35762,25 +36902,6 @@
       }
     },
     {
-      "id": "9c012e3316c185fe66bb65e1541653dd7bd6a1ef",
-      "url": "https://www.abc.net.au/news/2026-12-23/jimmy-lai-reportedly-hospitalised/107530304",
-      "title": "Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation",
-      "published_at": "2026-12-22T11:17:01-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "Rights groups have expressed \"grave concern\" over Lai's \"rapidly worsening\" condition and \"serious fears for his life\".",
-      "byline": "",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.929,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
       "id": "e5847d54c68f5869a65d8bff17fb24a821e3e0a5",
       "url": "https://dailytrust.com/zamfara-proposes-n7bn-for-women-empowerment-child-protection/",
       "title": "Zamfara Proposes N7bn For Women Empowerment, Child Protection",
@@ -35967,25 +37088,6 @@
       "bias_heuristic": {
         "article_type": "News",
         "sentiment": -0.945,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "5be2369d9b4a9994759272b2d36d8e5bc6fb8428",
-      "url": "https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082",
-      "title": "Maradona's doctor and medical team jailed over footballing great's death",
-      "published_at": "2026-12-22T10:48:26-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.",
-      "byline": "",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.942,
         "subjectivity_hint": "low"
       }
     },
@@ -36689,25 +37791,6 @@
       "bias_heuristic": {
         "article_type": "News",
         "sentiment": 0.71,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "f6a0c1d47a399529429992b6295dd679ca265d92",
-      "url": "https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402",
-      "title": "Sixth man jailed over sexual abuse of British woman Joanne Young",
-      "published_at": "2026-12-22T09:05:47-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "A sixth man has been jailed over the sexual abuse of a British woman who was repeatedly drugged and advertised for sex online by her then husband.",
-      "byline": "",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.941,
         "subjectivity_hint": "low"
       }
     },
@@ -37814,25 +38897,6 @@
       }
     },
     {
-      "id": "2e9993dad1fb99f7737428233baf8ba6a16d9199",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379013/indonesia-charges-4-teenagers-fatal-bullying-case",
-      "title": "Indonesia charges 4 teenagers in fatal bullying case",
-      "published_at": "2026-12-22T05:34:39-05:00",
-      "section": "South China Morning Post",
-      "source": "South China Morning Post",
-      "country": "Hong Kong, China",
-      "summary_auto": "Indonesian authorities charged four teenagers with premeditated murder on Tuesday over the death of a fellow girl in a bullying case that provoked outrage in the country, a lawyer for the victim’s family said. Silva Nur Intania Putri, 17, was assaulted in November after two of the defendants had picked her up from her parents’ house in Malang city, police said.",
-      "byline": "Agence France-Presse",
-      "feed_key": "scmp",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.986,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
       "id": "783e26cccdc9ade03be75f2c2acbcec9596f60fd",
       "url": "https://www.koreaherald.com/article/10977684",
       "title": "When a belated hit becomes a new beginning",
@@ -37868,63 +38932,6 @@
         "article_type": "News",
         "sentiment": 0.421,
         "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "32d6ec49a3e9578c9f07d82989224c5edaadf929",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379010/china-teacher-fired-slapping-student-during-fight-over-class-gaming-sparking-debate",
-      "title": "China teacher fired for slapping student during fight over in-class gaming, sparking debate",
-      "published_at": "2026-12-22T05:20:04-05:00",
-      "section": "South China Morning Post",
-      "source": "South China Morning Post",
-      "country": "Hong Kong, China",
-      "summary_auto": "A classroom altercation at a university in eastern China has sparked online controversy after a teacher and student slapped each other, leading to the instructor’s dismissal. On December 2, Jiang Qiuhong, a mental health education instructor at Yantai Institute of Science and Technology in Shandong province, was supervising an in-class quiz when she caught a student secretly playing mobile games. Jiang tried to stop him and take his phone, but was unsuccessful. She then told him to leave the...",
-      "byline": "Zoey Zhang",
-      "feed_key": "scmp",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.781,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "80c61e03e45c54a84b8d5d352e9d937fd8ea4296",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378971/could-better-us-china-ties-also-bring-stability-beijing-and-tokyo",
-      "title": "Could better US-China ties also bring stability for Beijing and Tokyo?",
-      "published_at": "2026-12-22T05:00:18-05:00",
-      "section": "South China Morning Post",
-      "source": "South China Morning Post",
-      "country": "Hong Kong, China",
-      "summary_auto": "Broader stability in China-US relations could also help to steady Beijing’s ties with Tokyo, alongside more balanced economic engagement and expanded people-to-people exchanges, according to a prominent Chinese academic. Guo Hai, executive dean of the Institute of Public Policy at the South China University of Technology in Guangzhou, said recent interactions between Beijing and Tokyo’s leaders indicated a “slight warming trend”.",
-      "byline": "Cao Jiaxuan",
-      "feed_key": "scmp",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.895,
-        "subjectivity_hint": "high"
-      }
-    },
-    {
-      "id": "390b0e79887da8945702fd863bac1336b62ce9c6",
-      "url": "https://www.scmp.com/business/companies/article/3378963/new-worlds-hk249-billion-debt-rescue-wins-key-backing-shareholders-face-dilemma",
-      "title": "New World’s HK$24.9 billion debt rescue wins key backing – but shareholders face a dilemma",
-      "published_at": "2026-12-22T05:00:15-05:00",
-      "section": "South China Morning Post",
-      "source": "South China Morning Post",
-      "country": "Hong Kong, China",
-      "summary_auto": "Proxy advisers Institutional Shareholder Services (ISS) and Glass Lewis have recommended that New World Development (NWD) shareholders vote in favour of its HK$24.9 billion (US$3.2 billion) rights issue and a related whitewash waiver allowing controlling shareholder Chow Tai Fook Enterprises (CTFE) to raise its stake without making a general offer. The dual endorsement gives the debt-laden Hong Kong developer a boost ahead of its January 6 extraordinary general meeting.",
-      "byline": "Peggy Ye",
-      "feed_key": "scmp",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.925,
-        "subjectivity_hint": "medium"
       }
     },
     {
@@ -38251,44 +39258,6 @@
       }
     },
     {
-      "id": "f9143239c6a1a27de5ae5e2df6325b24166a0829",
-      "url": "https://www.scmp.com/week-asia/politics/article/3378993/turkeys-unwanted-s-400s-come-catch-indonesia-russia-holds-keys",
-      "title": "Turkey’s unwanted S-400s come with a catch for Indonesia: Russia holds the keys",
-      "published_at": "2026-12-22T04:00:37-05:00",
-      "section": "South China Morning Post",
-      "source": "South China Morning Post",
-      "country": "Hong Kong, China",
-      "summary_auto": "Indonesia could plug a gap in its long-range air defences by acquiring the Russian-made S-400 missile systems Turkey is seeking to offload, but analysts warn Jakarta risks inheriting some of Ankara’s geopolitical headaches. Even if Indonesia bought the systems from Turkey, it would still need to rely on Moscow for spare parts and technical support, potentially exposing it to US sanctions while complicating efforts to integrate the weapons into its existing defence network, they said. Turkish...",
-      "byline": "Maria Siow",
-      "feed_key": "scmp",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.731,
-        "subjectivity_hint": "high"
-      }
-    },
-    {
-      "id": "dc6a8bafc5c4cefd0404d5c400501135ee035500",
-      "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378798/scmp-plus-year-review-2026",
-      "title": "SCMP Plus’ year in review 2026",
-      "published_at": "2026-12-22T04:00:11-05:00",
-      "section": "South China Morning Post",
-      "source": "South China Morning Post",
-      "country": "Hong Kong, China",
-      "summary_auto": "A historic trilateral meeting between the leaders of China, the United States and Russia and the four face-to-face meetings between Chinese President Xi Jinping and his US counterpart Donald Trump were headline news in 2026. So, too, were the efforts of Chinese policymakers to contain the economic fallout from the Iran war that contributed to a slowing of gross domestic product growth.",
-      "byline": "Raymond Ma",
-      "feed_key": "scmp",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.382,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
       "id": "4593234749a180e89edc8bebd2cc96e71d9c344d",
       "url": "https://www.cbc.ca/radio/whitecoat/quitting-cannabis-9.7470399?cmp=rss",
       "title": "Thinking of quitting cannabis? Here's what experts say can help",
@@ -38498,25 +39467,6 @@
       }
     },
     {
-      "id": "cb635b6ff473741b1cc0005402a0da8504c24cf1",
-      "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
-      "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
-      "published_at": "2026-12-22T03:45:15-05:00",
-      "section": "South China Morning Post",
-      "source": "South China Morning Post",
-      "country": "Hong Kong, China",
-      "summary_auto": "Intel ⁠has won major purchase commitments for its new artificial intelligence chips in China, three people familiar with the matter said, seizing an opening created by rival Nvidia’s deepening troubles in the world’s second-largest economy. The previously unreported push could mark a breakthrough for the once-dominant US chipmaker after years of struggling to challenge Nvidia in AI, as a smuggling scandal engulfing its rival and US export controls reshape China’s lucrative computing...",
-      "byline": "Reuters",
-      "feed_key": "scmp",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.207,
-        "subjectivity_hint": "high"
-      }
-    },
-    {
       "id": "d2f0796cf1cf08bd0adf4d694e9a3135932f64e6",
       "url": "https://www.koreaherald.com/article/10977650",
       "title": "Iconic former home of ex-president houses skincare business: report",
@@ -38555,25 +39505,6 @@
       }
     },
     {
-      "id": "f8f33628b3b57e4eaa564bb21473ea69e476a160",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3378857/europe-just-collateral-damage-us-china-tech-war",
-      "title": "Is Europe just collateral damage in the US-China tech war?",
-      "published_at": "2026-12-22T03:30:08-05:00",
-      "section": "South China Morning Post",
-      "source": "South China Morning Post",
-      "country": "Hong Kong, China",
-      "summary_auto": "While the expansion of the Group of 7 to the Group of 20 was meant to be inclusive, US President Donald Trump has made the G20 summit this year exclusive. He did not invite last year’s host, South Africa, to the gathering at his Doral golf resort near Miami, and gave China special treatment: Chinese President Xi Jinping was seated next to Trump, accorded the honour of speaking before all other foreign leaders and invited to a bilateral dinner with Trump. Most jarring for European leaders was...",
-      "byline": "Winston Mok",
-      "feed_key": "scmp",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "Opinion",
-        "sentiment": -0.164,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
       "id": "8ac1ee39079743500b9ede962521a5f30a7d6f33",
       "url": "https://www.koreaherald.com/article/10977632",
       "title": "Buick Electra E7 pairs EV-like punch with VIP comforts",
@@ -38609,25 +39540,6 @@
         "article_type": "News",
         "sentiment": 0.586,
         "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "004375b01d10c2476098b34a485ec912e4d7b110",
-      "url": "https://www.scmp.com/week-asia/people/article/3378987/tourist-disputes-us1630-nightlife-bill-thailand-until-police-check-cctv",
-      "title": "Tourist disputes US$1,630 nightlife bill in Thailand – until police check CCTV",
-      "published_at": "2026-12-22T03:19:17-05:00",
-      "section": "South China Morning Post",
-      "source": "South China Morning Post",
-      "country": "Hong Kong, China",
-      "summary_auto": "A tourist who asked police in Thailand to investigate a 55,660-baht (US$1,630) nightlife bill quickly dropped the complaint after security footage backed up what the venue had charged. Chonburi Tourist Police said on social media that officers patrolling Pattaya’s Walking Street stepped in at about 12.14am on Sunday to help an Italian visitor who had disputed food and drink charges at an unnamed venue. Officers walked the man back to the business, spoke to staff and reviewed CCTV recordings...",
-      "byline": "SCMP’s Asia desk",
-      "feed_key": "scmp",
-      "language": "en",
-      "first_seen_at": "2026-12-22T14:55:46.123352-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.527,
-        "subjectivity_hint": "medium"
       }
     },
     {
@@ -38799,25 +39711,6 @@
         "article_type": "News",
         "sentiment": 0.153,
         "subjectivity_hint": "medium"
-      }
-    },
-    {
-      "id": "e4027e87f02c3ff5efcbae1115d0c8e044ab403b",
-      "url": "https://www.abc.net.au/news/2026-12-22/victoria-st-albans-stabbing-angela-cima/107529760",
-      "title": "Man charged with murder over Melbourne shopping strip stabbing",
-      "published_at": "2026-12-22T02:26:30-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "A 44-year-old man was arrested on Sunday and has remained under police guard, with police alleging he stabbed Maidstone woman Angela Cima after an argument.",
-      "byline": "",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T02:34:44.478169-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.932,
-        "subjectivity_hint": "low"
       }
     },
     {
@@ -39201,25 +40094,6 @@
       }
     },
     {
-      "id": "a12910596941887a7e68f46c3b8d8fb65313e4db",
-      "url": "https://www.abc.net.au/news/2026-12-22/cold-front-ends-heatwave-weather-forecast-cooler-temperatures/107526772",
-      "title": "Three capital cities peak near 40C but heat expected to ease by Christmas",
-      "published_at": "2026-12-22T01:31:20-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "An extreme heatwave across southern parts of the country has seen temperatures soar in Melbourne, Adelaide and Hobart, but a cool change is expected from Wednesday.",
-      "byline": "",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T02:34:44.478169-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.735,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
       "id": "dd834953cde7ad9d7e9b4f68f60e41c734d2ccc7",
       "url": "https://capitalfm.africa/high-court-awards-advocate-sh500000-over-police-teargas-attack-during-2024-protests/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
       "title": "High Court awards advocate Sh500,000 over police teargas attack during 2024 protests",
@@ -39406,25 +40280,6 @@
       "bias_heuristic": {
         "article_type": "News",
         "sentiment": -0.527,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "4fdddf9448b4b62960582e1c50960a9226f74982",
-      "url": "https://www.abc.net.au/news/2026-12-22/how-victoria-coped-with-the-solstice-heatwave/107527722",
-      "title": "Cool change won't hit Melbourne until after midnight",
-      "published_at": "2026-12-22T01:13:28-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "Victorians have endured one of the hottest days of the year, coinciding with the summer solstice of nearly 15 hours of daylight.",
-      "byline": "Alex Sinnott, Erin Somerville, Jean Bell, Tyrone Dalton, and Lua Ikenasio",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T02:34:44.478169-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.318,
         "subjectivity_hint": "low"
       }
     },
@@ -39619,25 +40474,6 @@
       }
     },
     {
-      "id": "4770681341d85ce45b0d8b6cec54196c7e4601af",
-      "url": "https://www.abc.net.au/news/2026-12-22/light-plane-missing-darling-downs/107529056",
-      "title": "Search underway for missing light plane west of Brisbane",
-      "published_at": "2026-12-22T00:57:08-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "The flight departed Boonah airfield just before 9am but never arrived at Warwick airfield as planned.",
-      "byline": "",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T02:34:44.478169-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.153,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
       "id": "70f1d5e860cc81482e61e68573e0fc5ad58ae492",
       "url": "https://www.koreaherald.com/article/10977376",
       "title": "When party discipline threatens a lawmaker's future",
@@ -39695,25 +40531,6 @@
       }
     },
     {
-      "id": "0527c66a3a5b24a11dd7b692fd9f4462b337e158",
-      "url": "https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654",
-      "title": "Court slaps vegetable supplier with $12m fine after 'egregious' cartel conduct",
-      "published_at": "2026-12-22T00:54:28-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "One of Australia's largest vegetable wholesalers Perfection Fresh has been fined $12 million for fixing the price of broccoli, cauliflower and iceberg lettuce supplied to supermarket Aldi.",
-      "byline": "Emma Field",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T02:34:44.478169-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.778,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
       "id": "b383d2844694a05a8adfb14fd92e6d4b56dfd773",
       "url": "https://www.koreaherald.com/article/10977370",
       "title": "Korea University professor sets AI trap, catches 120 students cheating",
@@ -39748,25 +40565,6 @@
       "bias_heuristic": {
         "article_type": "News",
         "sentiment": 0.637,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "af2b3a7d7f61e28416e0054af2e273f4946287ff",
-      "url": "https://www.abc.net.au/news/2026-12-22/teens-sentenced-manslaughter-shellharbour-train-station/107523980",
-      "title": "Teens sentenced over fatal ambush of intellectually disabled man",
-      "published_at": "2026-12-22T00:44:41-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "Four teenagers have been given community corrections orders for their roles in the fatal ambush of a man lured to Shellharbour Junction train station on social media, while a fifth will be eligible for parole in early January.",
-      "byline": "Grace Crivellaro and Brooke Chandler",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T02:34:44.478169-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.691,
         "subjectivity_hint": "low"
       }
     },
@@ -40303,44 +41101,6 @@
       }
     },
     {
-      "id": "6f99c833259cfe2472e1f67860d129493d92a157",
-      "url": "https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038",
-      "title": "Driver has brush with bushfire, cool change arrives in SA",
-      "published_at": "2026-12-22T00:04:43-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "Firefighters are battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.",
-      "byline": "Matthew Ward Agius",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T02:34:44.478169-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.599,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "87dfb970a92b2e7198ffce22be4d850983a08c1d",
-      "url": "https://www.abc.net.au/news/2026-12-22/baked-and-no-baked-gifts-wrap/107480628",
-      "title": "Need a last-minute gift? Try these baked and no-bake goodies",
-      "published_at": "2026-12-22T00:04:29-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "There's nothing quite like a homemade gift and these easy treats are sure to be winners.",
-      "byline": "Jo Joyce",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T02:34:44.478169-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.895,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
       "id": "a48111c51f9c43f84f9a804c22c211a1c22f2cfc",
       "url": "https://en.antaranews.com/news/451007/indonesia-targets-global-leadership-in-halal-industry",
       "title": "Indonesia targets global leadership in halal industry",
@@ -40375,25 +41135,6 @@
       "bias_heuristic": {
         "article_type": "News",
         "sentiment": 0.557,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "b421dae2ccef2dd0fb7051ef17a8c6202080a238",
-      "url": "https://www.abc.net.au/news/2026-12-22/mp-kristie-johnston-new-attempt-kill-hobart-stadium-project/107528530",
-      "title": "Independent MP pushes bill to kill off Hobart stadium",
-      "published_at": "2026-12-21T23:36:50-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "Kristie Johnston is leading another push to kill Macquarie Point stadium, but her efforts will only be realised if Labor, which supports it, has a change of heart.",
-      "byline": "Lucy MacDonald",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T02:34:44.478169-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.654,
         "subjectivity_hint": "low"
       }
     },
@@ -40436,25 +41177,6 @@
       }
     },
     {
-      "id": "4a2b0e4139481e97269c66ad7f0cd519fc3ce92f",
-      "url": "https://www.abc.net.au/news/2026-12-22/landslip-hit-land-in-new-lambton-to-be-bought-back-and-fixed/107524092",
-      "title": "Long wait for landslip relief pays off with $50m package announced",
-      "published_at": "2026-12-21T23:31:11-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "The NSW and federal governments will fund a program to stabilise a large landslip site in suburban Newcastle and buy back properties from affected residents.",
-      "byline": "Ben Clifford and Carly Cook",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T02:34:44.478169-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.361,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
       "id": "b77bb1deb8447e06443c44c3881593712beef1d6",
       "url": "https://e.vnexpress.net/news/news/japanese-imperial-family-s-private-allowance-rises-for-first-time-in-30-years-5158823.html",
       "title": "Japanese imperial family's private allowance rises for first time in 30 years",
@@ -40474,25 +41196,6 @@
       }
     },
     {
-      "id": "f0a04adeba8aa0d5536623c02a77b2d08d6681a0",
-      "url": "https://www.abc.net.au/news/2026-12-22/teen-who-left-tradie-unconscious-convulsing-avoids-detention/107528514",
-      "title": "14yo boy who left man convulsing in Hungry Jacks attack spared detention",
-      "published_at": "2026-12-21T23:16:46-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "A 14-year-old boy who threw a rock at Mandurah tradesman and left him bleeding and convulsing on the ground, avoids detention.",
-      "byline": "Lucy Murray",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T02:34:44.478169-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.832,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
       "id": "7c762eaab092469f332c79bf57274aece5be25de",
       "url": "https://www.thehindu.com/news/international/who-is-catherine-pollard-the-new-interim-secretary-general-of-un/article71843706.ece",
       "title": "Who is Catherine Pollard, the new interim Secretary General of UN",
@@ -40509,44 +41212,6 @@
         "article_type": "News",
         "sentiment": 0.0,
         "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "cc134ddddf7a0ea85361f4e4581c6164c136a9d3",
-      "url": "https://www.abc.net.au/news/2026-12-22/sa-man-sentenced-to-life-in-prison-for-killing-mother/107527028",
-      "title": "Man jailed for life for murdering mother in 'vicious' pickaxe attack",
-      "published_at": "2026-12-21T23:00:51-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "Adelaide Hills man Bo De-Simone has been sentenced to life behind bars with a non-parole period of 23 years for killing his mother Linda Simon in 2022.",
-      "byline": "Eva Blandis",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T02:34:44.478169-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.956,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "64d76d00f977ac06ebe4f9d7b639631d0b5ad044",
-      "url": "https://www.abc.net.au/news/2026-12-22/eisenkot-trump-meeting-explainer/107525590",
-      "title": "Why Israel's new PM is heading to the White House",
-      "published_at": "2026-12-21T22:56:37-05:00",
-      "section": "ABC News",
-      "source": "ABC News",
-      "country": "Australia",
-      "summary_auto": "Gadi Eisenkot will hold his first face-to-face meeting with US President Donald Trump. What can we expect, and could this be the beginning of a new US-Israeli relationship?",
-      "byline": "Sami Sockol and Lachlan Bennett",
-      "feed_key": "abc",
-      "language": "en",
-      "first_seen_at": "2026-12-22T02:34:44.478169-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.0,
-        "subjectivity_hint": "high"
       }
     },
     {
@@ -46837,671 +47502,6 @@
         "sentiment": -0.202,
         "subjectivity_hint": "low"
       }
-    },
-    {
-      "id": "d8890c5c9c1a836f96ca2bc603aec6d48876ea92",
-      "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-      "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
-      "published_at": "2026-12-20T22:25:56-05:00",
-      "section": "France 24",
-      "source": "France 24",
-      "country": "France",
-      "summary_auto": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to 19, with rescuers continuing to search for a missing person after torrential rains devastated a coastal town for the second time in two weeks. The latest disaster brings the number of weather-related deaths since August to 85.",
-      "byline": "FRANCE 24",
-      "feed_key": "france24",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.966,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "23ba74c03889399a3147f39cb6eb1d1c5be2941b",
-      "url": "https://en.mercopress.com/2026/12/21/milei-to-make-year-end-national-address-possible-announcement-expected?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "title": "Milei to make year-end national address, possible announcement expected",
-      "published_at": "2026-12-20T22:23:00-05:00",
-      "section": "MercoPress",
-      "source": "MercoPress",
-      "country": "Uruguay",
-      "summary_auto": "Argentine President Javier Milei will address the nation on Tuesday 22 December at 20:30 in a year-end message that, according to Casa Rosada sources quoted by Infobae, could include an official announcement.",
-      "byline": "",
-      "feed_key": "mercopress",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.0,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
-      "id": "0f99f101285dc6249e8a5febc53c66180455834e",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "published_at": "2026-12-20T22:20:39-05:00",
-      "section": "BBC",
-      "source": "BBC",
-      "country": "United Kingdom",
-      "summary_auto": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "byline": "",
-      "feed_key": "bbc",
-      "language": "en",
-      "first_seen_at": "2026-12-20T12:48:04.981102-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.557,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "c9fec307ad5b55df511a92d7342d9e297bb693f0",
-      "url": "https://www.thehindu.com/news/national/21-indian-seafarers-safe-after-drone-attack-on-tanker-off-iraq/article71839974.ece",
-      "title": "Centre says 21 Indian seafarers safe after drone attack on tanker off Iraq",
-      "published_at": "2026-12-20T22:17:58-05:00",
-      "section": "The Hindu",
-      "source": "The Hindu",
-      "country": "India",
-      "summary_auto": "Shipping Ministry said it is in regular contact with the ship management company and the concerned authorities to ensure the ongoing security and well-being of the seafarers",
-      "byline": "",
-      "feed_key": "thehindu",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.586,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "854d27f8460d6d52a82a1734bf49325092358a49",
-      "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-      "title": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
-      "published_at": "2026-12-20T22:15:25-05:00",
-      "section": "France 24",
-      "source": "France 24",
-      "country": "France",
-      "summary_auto": "French President Emmanuel Macron is expected to visit troops serving in Lebanon on Monday as tensions grow between Hezbollah and the Lebanese government over efforts to disarm the Iran-backed group. The trip comes as the UN peacekeeping mission prepares to wind down and Israel maintains its military presence in the south. Follow our liveblog for the latest developments.",
-      "byline": "FRANCE 24",
-      "feed_key": "france24",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.052,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
-      "id": "5506ec1a9ebc0867459f0a5b8f164c87a24e01d6",
-      "url": "https://en.mercopress.com/2026/12/21/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "title": "US strike on alleged drug boat in Caribbean kills four",
-      "published_at": "2026-12-20T22:15:00-05:00",
-      "section": "MercoPress",
-      "source": "MercoPress",
-      "country": "Uruguay",
-      "summary_auto": "The United States reported that four people were killed in a strike on Saturday night against a vessel that, according to Washington, was carrying drugs in the Caribbean Sea. It was the second strike on a boat in less than 48 hours in the Donald Trump administration's military campaign against drug trafficking from Latin America.",
-      "byline": "",
-      "feed_key": "mercopress",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.827,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
-      "id": "b9c18d031aa4d88a6efd2a7b83a8745f5e63d448",
-      "url": "https://www.cbc.ca/player/play/9.7469875?cmp=rss",
-      "title": "Sask. man glows up home with 190K Christmas lights | The Moment",
-      "published_at": "2026-12-20T22:11:04-05:00",
-      "section": "Top Stories",
-      "source": "CBC News",
-      "country": "Canada",
-      "summary_auto": "Ian Moats tells The National about the moment he lit up his property with 190,000 Christmas lights to raise money for mental health units at hospitals in McLean, Sask.",
-      "byline": "",
-      "feed_key": "top_stories",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.0,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "923a83f80e79d94488194e434bc906d39cf0f38b",
-      "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "title": "US Senate passes new chip export controls in wake of Nvidia scandal",
-      "published_at": "2026-12-20T22:09:00-05:00",
-      "section": "MercoPress",
-      "source": "MercoPress",
-      "country": "Uruguay",
-      "summary_auto": "The US Senate unanimously approved new export controls on artificial intelligence chips in the early hours of Sunday, amid the controversy over the alleged diversion of Nvidia processors to China. The text now goes to the House of Representatives before reaching President Donald Trump.",
-      "byline": "",
-      "feed_key": "mercopress",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.586,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
-      "id": "c6f75adb69afaed6d73616ff16afcb36e3d595dd",
-      "url": "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "title": "UN Security Council fails again to pick interim leader, tries again Monday",
-      "published_at": "2026-12-20T22:03:00-05:00",
-      "section": "MercoPress",
-      "source": "MercoPress",
-      "country": "Uruguay",
-      "summary_auto": "The United Nations Security Council failed on Friday to recommend an interim leader for the organisation, less than two weeks before Secretary-General António Guterres's term ends on 31 December. The Council will meet again on Monday 21 December to try once more.",
-      "byline": "",
-      "feed_key": "mercopress",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.459,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "fb8abcc3f07ddfda8bb925f14bb318388806f357",
-      "url": "https://e.vnexpress.net/news/news/thai-queen-mother-s-crematorium-opens-for-public-viewing-5158310.html",
-      "title": "Thai Queen Mother's crematorium opens for public viewing",
-      "published_at": "2026-12-20T21:51:22-05:00",
-      "section": "VnExpress International",
-      "source": "VnExpress International",
-      "country": "Vietnam",
-      "summary_auto": "Crowds of Thais dressed in black or white posed for photos in front of the glittering crematorium of the late Queen Mother Sirikit which opened to the public Sunday, days after her cremation.",
-      "byline": "",
-      "feed_key": "vnexpress",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.0,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "ddca3d90a04e8cc05ecf86d5ee598b67c7fbadc9",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "title": "Many at Stanford want to know why a student charged with rape returned to class",
-      "published_at": "2026-12-20T21:48:47-05:00",
-      "section": "BBC",
-      "source": "BBC",
-      "country": "United Kingdom",
-      "summary_auto": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-      "byline": "",
-      "feed_key": "bbc",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.875,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
-      "id": "88fd0a77a86a7d11a739cf010120a7e03641d445",
-      "url": "https://en.antaranews.com/news/450854/jakarta-readies-weather-measures-transport-for-bts-concerts",
-      "title": "Jakarta readies weather measures, transport for BTS concerts",
-      "published_at": "2026-12-20T21:27:38-05:00",
-      "section": "ANTARA News",
-      "source": "ANTARA News",
-      "country": "Indonesia",
-      "summary_auto": "The Jakarta Provincial Government is preparing weather modification operations ahead of concerts by international ...",
-      "byline": "",
-      "feed_key": "antaranews",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.0,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "e0bd60fde1ad061256dcb0fc16935ef55acfb504",
-      "url": "https://en.antaranews.com/news/450851/ri-encourages-innovation-to-preserve-culture-for-youngsters",
-      "title": "RI encourages innovation to preserve culture for youngsters",
-      "published_at": "2026-12-20T21:16:34-05:00",
-      "section": "ANTARA News",
-      "source": "ANTARA News",
-      "country": "Indonesia",
-      "summary_auto": "Minister of Culture Fadli Zon said digital innovation could help keep Indonesian culture relevant amid changing times, ...",
-      "byline": "",
-      "feed_key": "antaranews",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.869,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
-      "id": "1dce82586e6a6b3c109df49fe9a45e4717236ecc",
-      "url": "https://www.thehindu.com/news/national/ministry-of-external-affairs-india-summons-pakistan-diplomat-cross-border-infiltration-ferozepur-border-security/article71837751.ece",
-      "title": "MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector",
-      "published_at": "2026-12-20T21:07:01-05:00",
-      "section": "The Hindu",
-      "source": "The Hindu",
-      "country": "India",
-      "summary_auto": "The MEA further warned Pakistani diplomat that definitive measures will be taken to prevent the recurrence of such incidents",
-      "byline": "",
-      "feed_key": "thehindu",
-      "language": "en",
-      "first_seen_at": "2026-12-20T12:48:04.981102-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.25,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "cfed63ddb1d454e3f18711fea5af4899b7d6b7a2",
-      "url": "https://www.rnz.co.nz/news/pacific/3297744/saipan-declares-emergency-over-fire-at-island-s-only-landfill",
-      "title": "Saipan declares emergency over fire at island’s only landfill",
-      "published_at": "2026-12-20T20:50:13-05:00",
-      "section": "RNZ Pacific",
-      "source": "RNZ Pacific",
-      "country": "New Zealand",
-      "summary_auto": "The Northern Marianas declares a major disaster and state of emergency on Saipan following a fire at the island's landfill.",
-      "byline": "",
-      "feed_key": "rnzp",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.924,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "28a34455aad92e79de3d8a9af76675b6ae747efa",
-      "url": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece",
-      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-      "published_at": "2026-12-20T20:45:52-05:00",
-      "section": "The Hindu",
-      "source": "The Hindu",
-      "country": "India",
-      "summary_auto": "The master of ‌a ⁠bulk carrier in ⁠the Strait of Hormuz reported being struck by an unknown projectile ​on the ‌starboard quarter, which started a fire, says United Kingdom Maritime Trade Operations",
-      "byline": "",
-      "feed_key": "thehindu",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.382,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "83cd8baca89a61c0c2f1db3f6526e9e4bb3d18d7",
-      "url": "https://news.cgtn.com/news/2026-12-21/Martin-Jacques-China-s-feedback-system-is-remarkably-advanced-1T2cl8sfhSw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "title": "Martin Jacques: China's feedback system is remarkably advanced",
-      "published_at": "2026-12-20T20:21:55-05:00",
-      "section": "CGTN",
-      "source": "CGTN",
-      "country": "China",
-      "summary_auto": "Martin Jacques: China's feedback system is remarkably advanced",
-      "byline": "",
-      "feed_key": "cgtn",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.555,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "a9c3715035b85dcc4878c11f68c0c7fa3617cf3a",
-      "url": "https://news.cgtn.com/news/2026-12-21/China-s-Village-Super-League-brings-the-world-to-Guizhou--1T2XV4rmrvi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "title": "China's Village Super League brings the world to Guizhou",
-      "published_at": "2026-12-20T20:13:53-05:00",
-      "section": "CGTN",
-      "source": "CGTN",
-      "country": "China",
-      "summary_auto": "China's Village Super League brings the world to Guizhou",
-      "byline": "",
-      "feed_key": "cgtn",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.832,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "e05efb3a1433f3ec16d80680c749c064d270cf92",
-      "url": "https://news.cgtn.com/news/2026-12-21/China-s-young-people-knead-their-way-to-a-better-weekend-1T2XADzBJHW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "title": "China's young people knead their way to a better weekend",
-      "published_at": "2026-12-20T20:11:22-05:00",
-      "section": "CGTN",
-      "source": "CGTN",
-      "country": "China",
-      "summary_auto": "China's young people knead their way to a better weekend",
-      "byline": "",
-      "feed_key": "cgtn",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.7,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "e76053cbc81ae348a3a42463bff769069cd81204",
-      "url": "https://www.rnz.co.nz/news/pacific/3294952/fiji-finally-sets-a-date-for-general-election-referendum",
-      "title": "Fiji finally sets a date for general election, referendum",
-      "published_at": "2026-12-20T20:01:45-05:00",
-      "section": "RNZ Pacific",
-      "source": "RNZ Pacific",
-      "country": "New Zealand",
-      "summary_auto": "Fiji will hold its next general election on 3 February 2027, after the country's president issued the writ.",
-      "byline": "",
-      "feed_key": "rnzp",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.0,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "2a5c5010c143acc957034186779fd7f9b1c1a5be",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "published_at": "2026-12-20T19:28:22-05:00",
-      "section": "BBC",
-      "source": "BBC",
-      "country": "United Kingdom",
-      "summary_auto": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
-      "byline": "",
-      "feed_key": "bbc",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.494,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
-      "id": "6b9b56d5bfa385b8277072cb7ab0b55f95408790",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "title": "We're optimistic about the new Spanish government",
-      "published_at": "2026-12-20T19:27:51-05:00",
-      "section": "BBC",
-      "source": "BBC",
-      "country": "United Kingdom",
-      "summary_auto": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "byline": "",
-      "feed_key": "bbc",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.382,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
-      "id": "c9413b14385bd60c18263b6f905061b4c7bff524",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "published_at": "2026-12-20T19:12:22-05:00",
-      "section": "BBC",
-      "source": "BBC",
-      "country": "United Kingdom",
-      "summary_auto": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "byline": "",
-      "feed_key": "bbc",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.848,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "00ad3a867f64e8f7c854637a25c93f827cc65169",
-      "url": "https://www.rnz.co.nz/life/food/kava-is-having-a-moment-but-there-s-more-to-it-than-what-s-in-the-cup",
-      "title": "Kava is having a moment, but there's more to it than what's in the cup",
-      "published_at": "2026-12-20T18:50:02-05:00",
-      "section": "RNZ Pacific",
-      "source": "RNZ Pacific",
-      "country": "New Zealand",
-      "summary_auto": "As kava use grows, experts say understanding the traditions behind the drink matters more than ever.",
-      "byline": "",
-      "feed_key": "rnzp",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.039,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "f65f88cb79fe8ebf458dcdb6689c2af0d0e92b3d",
-      "url": "https://www.cbc.ca/news/canada/british-columbia/pacific-blue-cross-restores-online-access-after-more-than-3-weeks-of-disruptions-9.7469779?cmp=rss",
-      "title": "B.C.’s largest health benefits provider restores online access after more than 3 weeks of disruptions",
-      "published_at": "2026-12-20T18:23:22-05:00",
-      "section": "Canada",
-      "source": "CBC News",
-      "country": "Canada",
-      "summary_auto": "B.C. ’s largest health benefits provider has put its systems back online after a cyber incident caused disruptions for 24 days. Pacific Blue Cross said in a Saturday update that online access was restored for members, providers and administrators, with some functionality remaining limited.",
-      "byline": "Arden McLeod",
-      "feed_key": "canada",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.477,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "a1f09a53a7c8d2afc08ede2a5ed01ee4601efba8",
-      "url": "https://en.antaranews.com/news/450848/interfaith-representatives-pray-for-peace-in-jakarta-ahead-of-new-year",
-      "title": "Interfaith representatives pray for peace in Jakarta ahead of New Year",
-      "published_at": "2026-12-20T17:56:58-05:00",
-      "section": "ANTARA News",
-      "source": "ANTARA News",
-      "country": "Indonesia",
-      "summary_auto": "Interfaith representatives gathered in Jakarta on Sunday morning to pray for peace and harmony across Indonesia ahead ...",
-      "byline": "",
-      "feed_key": "antaranews",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.923,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "0a8f09c033dee730b0de5b5750863227d9b51b97",
-      "url": "https://www.thehindu.com/news/international/french-fm-urges-israel-to-withdraw-troops-from-lebanon-slams-settlement-expansion/article71839314.ece",
-      "title": "French FM urges Israel to withdraw troops from Lebanon, slams settlement expansion",
-      "published_at": "2026-12-20T17:55:44-05:00",
-      "section": "The Hindu",
-      "source": "The Hindu",
-      "country": "India",
-      "summary_auto": "Israel's new government led by Prime Minister Gadi Eisenkot has been trying to rebuild its foreign relations since coming to office this month",
-      "byline": "",
-      "feed_key": "thehindu",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.0,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "81b7eafed1298fcb2157a47342792f8ae061a667",
-      "url": "https://www.cbc.ca/news/canada/british-columbia/snowmobile-death-bc-9.7469783?cmp=rss",
-      "title": "Alberta teen killed in avalanche while snowmobiling with father near Golden, B.C.",
-      "published_at": "2026-12-20T17:48:52-05:00",
-      "section": "Top Stories",
-      "source": "CBC News",
-      "country": "Canada",
-      "summary_auto": "A 14-year-old boy from Calgary has died following an avalanche in the Quartz Creek snowmobiling area west of Golden, B.C.",
-      "byline": "",
-      "feed_key": "top_stories",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.844,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "1ba7f21d497e922b68d49cc72515849eab1fc15a",
-      "url": "https://www.thehindu.com/news/international/colombia-quinchia-risaralda-shooting/article71839311.ece",
-      "title": "Eight killed, seven wounded in Colombia shooting",
-      "published_at": "2026-12-20T17:25:45-05:00",
-      "section": "The Hindu",
-      "source": "The Hindu",
-      "country": "India",
-      "summary_auto": "Risaralda Governor Juan Diego Patino condemned the attack and said his office had offered a reward of up to 50 million pesos (about $14,000) for information leading to the capture of those responsible.",
-      "byline": "",
-      "feed_key": "thehindu",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.67,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "ca526acc3edfe804712dea6a979d4418ac570824",
-      "url": "https://www.rnz.co.nz/news/pacific/3292698/us-bluefin-limits-increase-fourfold-in-pacific",
-      "title": "US bluefin limits increase fourfold in Pacific",
-      "published_at": "2026-12-20T17:19:33-05:00",
-      "section": "RNZ Pacific",
-      "source": "RNZ Pacific",
-      "country": "New Zealand",
-      "summary_auto": "The National Oceanic and Atmospheric Administration (NOAA) said it was a hard-won catch limit increase, of 40-metric-tonnes of bluefin each year.",
-      "byline": "",
-      "feed_key": "rnzp",
-      "language": "en",
-      "first_seen_at": "2026-12-21T02:17:31.516263-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.557,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
-      "id": "46d4a200e26a7da8b4cbecc681338e278a30bb5d",
-      "url": "https://www.cbc.ca/news/canada/sudbury/victoria-cross-jess-larochelle-afghan-war-9.7467186?cmp=rss",
-      "title": "Victoria Cross panel chair defends decision to not upgrade honours for Afghan war vets",
-      "published_at": "2026-12-20T17:03:13-05:00",
-      "section": "Top Stories",
-      "source": "CBC News",
-      "country": "Canada",
-      "summary_auto": "The head of the independent panel ordered to review information related to military honours from the Afghan War says that despite public criticism of the decision not to recommend upgrading 20 service medals to the Victoria Cross, \"we did it in good faith.\"",
-      "byline": "Jessica Pope",
-      "feed_key": "top_stories",
-      "language": "en",
-      "first_seen_at": "2026-12-20T17:19:55.426068-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.303,
-        "subjectivity_hint": "medium"
-      }
-    },
-    {
-      "id": "345726e1bc73a2582092d1c9f9580fce7b51805d",
-      "url": "https://mexiconewsdaily.com/culture/mexican-government-replaced-santa-quetzalcoatl/",
-      "title": "Remembering the year Mexico’s government replaced Santa Claus with Quetzalcóatl",
-      "published_at": "2026-12-20T17:00:27-05:00",
-      "section": "Mexico News Daily",
-      "source": "Mexico News Daily",
-      "country": "Mexico",
-      "summary_auto": "Does Quetzalcóatl care if you're naughty or nice? For one Christmas in Mexico, he did, when Santa Claus was replaced by the ancient deity. The post  Remembering the year Mexico’s government replaced Santa Claus with Quetzalcóatl  appeared first on  Mexico News Daily",
-      "byline": "Andrea Fischer",
-      "feed_key": "mexiconewsdaily",
-      "language": "en",
-      "first_seen_at": "2026-12-20T17:19:55.426068-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.718,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "fcb9e8da82b9c91f42c6c87ea354227acca39451",
-      "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
-      "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
-      "published_at": "2026-12-20T16:55:40-05:00",
-      "section": "The Hindu",
-      "source": "The Hindu",
-      "country": "India",
-      "summary_auto": "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly",
-      "byline": "",
-      "feed_key": "thehindu",
-      "language": "en",
-      "first_seen_at": "2026-12-20T17:19:55.426068-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": -0.625,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "1799004dc692703653681f4385f5f434d236c9b4",
-      "url": "https://dailynewsegypt.com/2026/12/20/al-sisi-launches-egypts-second-national-human-rights-strategy-for-2027-2031/",
-      "title": "Al-Sisi launches Egypt’s second national human rights strategy for 2027-2031",
-      "published_at": "2026-12-20T16:06:42-05:00",
-      "section": "Daily News Egypt",
-      "source": "Daily News Egypt",
-      "country": "Egypt",
-      "summary_auto": "President Abdel Fattah Al-Sisi has launched Egypt’s second National Human Rights Strategy, covering 2027 to 2031, and said the Egyptian citizen remains the state’s priority in building what he calls the New Republic. Speaking at the launch ceremony, Sisi began by congratulating those present on International Human Rights Day, which fell a few days earlier. […] \n The post  Al-Sisi launches Egypt’s second national human rights strategy for 2027-2031  first appeared on  Dailynewsegypt .",
-      "byline": "Daily News Egypt",
-      "feed_key": "dailynewsegypt",
-      "language": "en",
-      "first_seen_at": "2026-12-20T17:19:55.426068-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.128,
-        "subjectivity_hint": "low"
-      }
-    },
-    {
-      "id": "e7541d4348259e3fbe07f4308bebb83170bbf608",
-      "url": "https://www.cbc.ca/player/play/9.4228962?cmp=rss",
-      "title": "Cross Country Checkup: What questions do you have about meal prep and food safety over the holidays?",
-      "published_at": "2026-12-20T16:06:00-05:00",
-      "section": "Top Stories",
-      "source": "CBC News",
-      "country": "Canada",
-      "summary_auto": "E.coli, Listeria and Salmonella... there's some guests you don't want at the dinner table. What questions do you have about meal prep and food safety?",
-      "byline": "",
-      "feed_key": "top_stories",
-      "language": "en",
-      "first_seen_at": "2026-12-20T17:19:55.426068-05:00",
-      "bias_heuristic": {
-        "article_type": "News",
-        "sentiment": 0.809,
-        "subjectivity_hint": "low"
-      }
     }
   ],
   "feed_status": [
@@ -47517,14 +47517,14 @@
       "source": "CBC News",
       "country": "Canada",
       "status": "ok",
-      "count": 7
+      "count": 9
     },
     {
       "key": "world",
       "source": "CBC News",
       "country": "Canada",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "key": "business",
@@ -47580,7 +47580,7 @@
       "source": "BBC",
       "country": "United Kingdom",
       "status": "ok",
-      "count": 14
+      "count": 17
     },
     {
       "key": "abc",
@@ -47636,7 +47636,7 @@
       "source": "Daily News Egypt",
       "country": "Egypt",
       "status": "ok",
-      "count": 5
+      "count": 10
     },
     {
       "key": "agenciabrasil",
@@ -47685,7 +47685,7 @@
       "source": "RNZ Pacific",
       "country": "New Zealand",
       "status": "ok",
-      "count": 1
+      "count": 0
     }
   ],
   "retention_days": 14,
